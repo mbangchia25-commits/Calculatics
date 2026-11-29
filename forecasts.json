@@ -1,16 +1,16 @@
 {
-  "updated_at": "2026-11-29T00:44:05.488126+00:00",
+  "updated_at": "2026-11-29T04:57:48.944696+00:00",
   "matches": [
     {
       "id": 555101,
       "competition": "Campeonato Brasileiro S\u00e9rie A",
       "utcDate": "2026-11-29T00:00:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "homeTeam": "Botafogo",
       "awayTeam": "Bahia",
       "score": {
-        "home": null,
-        "away": null
+        "home": 1,
+        "away": 2
       },
       "forecast": {
         "home_prob": 46,
@@ -182,12 +182,12 @@
       }
     },
     {
-      "id": 560660,
+      "id": 560657,
       "competition": "Premier League",
       "utcDate": "2026-11-29T14:05:00Z",
       "status": "TIMED",
-      "homeTeam": "Sunderland",
-      "awayTeam": "Tottenham",
+      "homeTeam": "Fulham",
+      "awayTeam": "Bournemouth",
       "score": {
         "home": null,
         "away": null
@@ -200,12 +200,12 @@
       }
     },
     {
-      "id": 560657,
+      "id": 560660,
       "competition": "Premier League",
       "utcDate": "2026-11-29T14:05:00Z",
       "status": "TIMED",
-      "homeTeam": "Fulham",
-      "awayTeam": "Bournemouth",
+      "homeTeam": "Sunderland",
+      "awayTeam": "Tottenham",
       "score": {
         "home": null,
         "away": null
@@ -326,12 +326,12 @@
       }
     },
     {
-      "id": 560654,
-      "competition": "Premier League",
+      "id": 565871,
+      "competition": "Bundesliga",
       "utcDate": "2026-11-29T16:30:00Z",
       "status": "TIMED",
-      "homeTeam": "Arsenal",
-      "awayTeam": "Man City",
+      "homeTeam": "Hoffenheim",
+      "awayTeam": "Augsburg",
       "score": {
         "home": null,
         "away": null
@@ -344,12 +344,12 @@
       }
     },
     {
-      "id": 565871,
-      "competition": "Bundesliga",
+      "id": 560654,
+      "competition": "Premier League",
       "utcDate": "2026-11-29T16:30:00Z",
       "status": "TIMED",
-      "homeTeam": "Hoffenheim",
-      "awayTeam": "Augsburg",
+      "homeTeam": "Arsenal",
+      "awayTeam": "Man City",
       "score": {
         "home": null,
         "away": null
@@ -434,12 +434,12 @@
       }
     },
     {
-      "id": 558822,
-      "competition": "Eredivisie",
+      "id": 555109,
+      "competition": "Campeonato Brasileiro S\u00e9rie A",
       "utcDate": "2026-11-29T19:00:00Z",
       "status": "TIMED",
-      "homeTeam": "NEC",
-      "awayTeam": "Twente",
+      "homeTeam": "Vit\u00f3ria",
+      "awayTeam": "Santos",
       "score": {
         "home": null,
         "away": null
@@ -452,12 +452,12 @@
       }
     },
     {
-      "id": 555109,
-      "competition": "Campeonato Brasileiro S\u00e9rie A",
+      "id": 558822,
+      "competition": "Eredivisie",
       "utcDate": "2026-11-29T19:00:00Z",
       "status": "TIMED",
-      "homeTeam": "Vit\u00f3ria",
-      "awayTeam": "Santos",
+      "homeTeam": "NEC",
+      "awayTeam": "Twente",
       "score": {
         "home": null,
         "away": null
@@ -560,12 +560,12 @@
       }
     },
     {
-      "id": 555103,
+      "id": 555106,
       "competition": "Campeonato Brasileiro S\u00e9rie A",
       "utcDate": "2026-11-29T21:30:00Z",
       "status": "TIMED",
-      "homeTeam": "Corinthians",
-      "awayTeam": "Gr\u00eamio",
+      "homeTeam": "Internacional",
+      "awayTeam": "Bragantino",
       "score": {
         "home": null,
         "away": null
@@ -578,12 +578,12 @@
       }
     },
     {
-      "id": 555106,
+      "id": 555103,
       "competition": "Campeonato Brasileiro S\u00e9rie A",
       "utcDate": "2026-11-29T21:30:00Z",
       "status": "TIMED",
-      "homeTeam": "Internacional",
-      "awayTeam": "Bragantino",
+      "homeTeam": "Corinthians",
+      "awayTeam": "Gr\u00eamio",
       "score": {
         "home": null,
         "away": null
