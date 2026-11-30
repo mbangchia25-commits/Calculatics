@@ -1,16 +1,16 @@
 {
-  "updated_at": "2026-11-30T16:54:22.200757+00:00",
+  "updated_at": "2026-11-30T20:38:57.233369+00:00",
   "matches": [
     {
       "id": 558516,
       "competition": "Serie A",
       "utcDate": "2026-11-30T17:30:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "homeTeam": "Lecce",
       "awayTeam": "Atalanta",
       "score": {
-        "home": null,
-        "away": null
+        "home": 1,
+        "away": 2
       },
       "forecast": {
         "home_prob": 46,
@@ -23,12 +23,12 @@
       "id": 558510,
       "competition": "Serie A",
       "utcDate": "2026-11-30T19:45:00Z",
-      "status": "TIMED",
+      "status": "IN_PLAY",
       "homeTeam": "Cagliari",
       "awayTeam": "Milan",
       "score": {
-        "home": null,
-        "away": null
+        "home": 0,
+        "away": 1
       },
       "forecast": {
         "home_prob": 46,
@@ -41,30 +41,12 @@
       "id": 564763,
       "competition": "Primera Division",
       "utcDate": "2026-11-30T20:00:00Z",
-      "status": "TIMED",
+      "status": "IN_PLAY",
       "homeTeam": "Espanyol",
       "awayTeam": "Getafe",
       "score": {
-        "home": null,
-        "away": null
-      },
-      "forecast": {
-        "home_prob": 46,
-        "draw_prob": 26,
-        "away_prob": 28,
-        "tip": "1"
-      }
-    },
-    {
-      "id": 567360,
-      "competition": "Primeira Liga",
-      "utcDate": "2026-11-30T20:15:00Z",
-      "status": "TIMED",
-      "homeTeam": "SL Benfica",
-      "awayTeam": "Famalic\u00e3o",
-      "score": {
-        "home": null,
-        "away": null
+        "home": 0,
+        "away": 0
       },
       "forecast": {
         "home_prob": 46,
@@ -77,12 +59,30 @@
       "id": 567359,
       "competition": "Primeira Liga",
       "utcDate": "2026-11-30T20:15:00Z",
-      "status": "TIMED",
+      "status": "IN_PLAY",
       "homeTeam": "Casa Pia",
       "awayTeam": "Braga",
       "score": {
-        "home": null,
-        "away": null
+        "home": 0,
+        "away": 0
+      },
+      "forecast": {
+        "home_prob": 46,
+        "draw_prob": 26,
+        "away_prob": 28,
+        "tip": "1"
+      }
+    },
+    {
+      "id": 567360,
+      "competition": "Primeira Liga",
+      "utcDate": "2026-11-30T20:15:00Z",
+      "status": "IN_PLAY",
+      "homeTeam": "SL Benfica",
+      "awayTeam": "Famalic\u00e3o",
+      "score": {
+        "home": 1,
+        "away": 0
       },
       "forecast": {
         "home_prob": 46,
