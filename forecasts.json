@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-02T01:39:09.667513+00:00",
+  "updated_at": "2026-12-02T05:57:57.495534+00:00",
   "matches": [
     {
       "id": 564855,
@@ -8,42 +8,6 @@
       "status": "TIMED",
       "homeTeam": "Real Sociedad",
       "awayTeam": "Real Madrid",
-      "score": {
-        "home": null,
-        "away": null
-      },
-      "forecast": {
-        "home_prob": 46,
-        "draw_prob": 26,
-        "away_prob": 28,
-        "tip": "1"
-      }
-    },
-    {
-      "id": 560669,
-      "competition": "Premier League",
-      "utcDate": "2026-12-02T19:30:00Z",
-      "status": "TIMED",
-      "homeTeam": "Man City",
-      "awayTeam": "Leeds United",
-      "score": {
-        "home": null,
-        "away": null
-      },
-      "forecast": {
-        "home_prob": 46,
-        "draw_prob": 26,
-        "away_prob": 28,
-        "tip": "1"
-      }
-    },
-    {
-      "id": 560664,
-      "competition": "Premier League",
-      "utcDate": "2026-12-02T19:30:00Z",
-      "status": "TIMED",
-      "homeTeam": "Hull City",
-      "awayTeam": "Nottingham",
       "score": {
         "home": null,
         "away": null
@@ -92,12 +56,12 @@
       }
     },
     {
-      "id": 560671,
+      "id": 560669,
       "competition": "Premier League",
-      "utcDate": "2026-12-02T20:15:00Z",
+      "utcDate": "2026-12-02T19:30:00Z",
       "status": "TIMED",
-      "homeTeam": "Bournemouth",
-      "awayTeam": "Brighton Hove",
+      "homeTeam": "Man City",
+      "awayTeam": "Leeds United",
       "score": {
         "home": null,
         "away": null
@@ -110,12 +74,30 @@
       }
     },
     {
-      "id": 560666,
+      "id": 560664,
+      "competition": "Premier League",
+      "utcDate": "2026-12-02T19:30:00Z",
+      "status": "TIMED",
+      "homeTeam": "Hull City",
+      "awayTeam": "Nottingham",
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "forecast": {
+        "home_prob": 46,
+        "draw_prob": 26,
+        "away_prob": 28,
+        "tip": "1"
+      }
+    },
+    {
+      "id": 560667,
       "competition": "Premier League",
       "utcDate": "2026-12-02T20:15:00Z",
       "status": "TIMED",
-      "homeTeam": "Aston Villa",
-      "awayTeam": "Everton",
+      "homeTeam": "Brentford",
+      "awayTeam": "Arsenal",
       "score": {
         "home": null,
         "away": null
@@ -146,12 +128,30 @@
       }
     },
     {
-      "id": 560667,
+      "id": 560671,
       "competition": "Premier League",
       "utcDate": "2026-12-02T20:15:00Z",
       "status": "TIMED",
-      "homeTeam": "Brentford",
-      "awayTeam": "Arsenal",
+      "homeTeam": "Bournemouth",
+      "awayTeam": "Brighton Hove",
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "forecast": {
+        "home_prob": 46,
+        "draw_prob": 26,
+        "away_prob": 28,
+        "tip": "1"
+      }
+    },
+    {
+      "id": 560666,
+      "competition": "Premier League",
+      "utcDate": "2026-12-02T20:15:00Z",
+      "status": "TIMED",
+      "homeTeam": "Aston Villa",
+      "awayTeam": "Everton",
       "score": {
         "home": null,
         "away": null
