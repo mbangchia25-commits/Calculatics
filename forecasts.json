@@ -1,16 +1,16 @@
 {
-  "updated_at": "2026-12-02T17:45:31.640131+00:00",
+  "updated_at": "2026-12-02T21:51:10.410371+00:00",
   "matches": [
     {
       "id": 564855,
       "competition": "Primera Division",
       "utcDate": "2026-12-02T18:00:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "homeTeam": "Real Sociedad",
       "awayTeam": "Real Madrid",
       "score": {
-        "home": null,
-        "away": null
+        "home": 0,
+        "away": 4
       },
       "forecast": {
         "home_prob": 46,
@@ -23,12 +23,12 @@
       "id": 560669,
       "competition": "Premier League",
       "utcDate": "2026-12-02T19:30:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "homeTeam": "Man City",
       "awayTeam": "Leeds United",
       "score": {
-        "home": null,
-        "away": null
+        "home": 2,
+        "away": 0
       },
       "forecast": {
         "home_prob": 46,
@@ -41,12 +41,12 @@
       "id": 560664,
       "competition": "Premier League",
       "utcDate": "2026-12-02T19:30:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "homeTeam": "Hull City",
       "awayTeam": "Nottingham",
       "score": {
-        "home": null,
-        "away": null
+        "home": 1,
+        "away": 1
       },
       "forecast": {
         "home_prob": 46,
@@ -59,12 +59,12 @@
       "id": 560663,
       "competition": "Premier League",
       "utcDate": "2026-12-02T19:30:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "homeTeam": "Liverpool",
       "awayTeam": "Sunderland",
       "score": {
-        "home": null,
-        "away": null
+        "home": 2,
+        "away": 1
       },
       "forecast": {
         "home_prob": 46,
@@ -77,30 +77,12 @@
       "id": 560665,
       "competition": "Premier League",
       "utcDate": "2026-12-02T19:30:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "homeTeam": "Chelsea",
       "awayTeam": "Crystal Palace",
       "score": {
-        "home": null,
-        "away": null
-      },
-      "forecast": {
-        "home_prob": 46,
-        "draw_prob": 26,
-        "away_prob": 28,
-        "tip": "1"
-      }
-    },
-    {
-      "id": 560666,
-      "competition": "Premier League",
-      "utcDate": "2026-12-02T20:15:00Z",
-      "status": "TIMED",
-      "homeTeam": "Aston Villa",
-      "awayTeam": "Everton",
-      "score": {
-        "home": null,
-        "away": null
+        "home": 2,
+        "away": 1
       },
       "forecast": {
         "home_prob": 46,
@@ -113,12 +95,12 @@
       "id": 560671,
       "competition": "Premier League",
       "utcDate": "2026-12-02T20:15:00Z",
-      "status": "TIMED",
+      "status": "IN_PLAY",
       "homeTeam": "Bournemouth",
       "awayTeam": "Brighton Hove",
       "score": {
-        "home": null,
-        "away": null
+        "home": 0,
+        "away": 0
       },
       "forecast": {
         "home_prob": 46,
@@ -128,15 +110,15 @@
       }
     },
     {
-      "id": 560667,
+      "id": 560666,
       "competition": "Premier League",
       "utcDate": "2026-12-02T20:15:00Z",
-      "status": "TIMED",
-      "homeTeam": "Brentford",
-      "awayTeam": "Arsenal",
+      "status": "IN_PLAY",
+      "homeTeam": "Aston Villa",
+      "awayTeam": "Everton",
       "score": {
-        "home": null,
-        "away": null
+        "home": 1,
+        "away": 1
       },
       "forecast": {
         "home_prob": 46,
@@ -149,12 +131,30 @@
       "id": 560670,
       "competition": "Premier League",
       "utcDate": "2026-12-02T20:15:00Z",
-      "status": "TIMED",
+      "status": "IN_PLAY",
       "homeTeam": "Newcastle",
       "awayTeam": "Man United",
       "score": {
-        "home": null,
-        "away": null
+        "home": 1,
+        "away": 0
+      },
+      "forecast": {
+        "home_prob": 46,
+        "draw_prob": 26,
+        "away_prob": 28,
+        "tip": "1"
+      }
+    },
+    {
+      "id": 560667,
+      "competition": "Premier League",
+      "utcDate": "2026-12-02T20:15:00Z",
+      "status": "IN_PLAY",
+      "homeTeam": "Brentford",
+      "awayTeam": "Arsenal",
+      "score": {
+        "home": 0,
+        "away": 1
       },
       "forecast": {
         "home_prob": 46,
@@ -167,12 +167,12 @@
       "id": 564857,
       "competition": "Primera Division",
       "utcDate": "2026-12-02T20:30:00Z",
-      "status": "TIMED",
+      "status": "IN_PLAY",
       "homeTeam": "Bar\u00e7a",
       "awayTeam": "Atleti",
       "score": {
-        "home": null,
-        "away": null
+        "home": 2,
+        "away": 0
       },
       "forecast": {
         "home_prob": 46,
