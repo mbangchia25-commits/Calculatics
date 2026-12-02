@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-02T13:51:25.416172+00:00",
+  "updated_at": "2026-12-02T17:45:31.640131+00:00",
   "matches": [
     {
       "id": 564855,
@@ -56,24 +56,6 @@
       }
     },
     {
-      "id": 560665,
-      "competition": "Premier League",
-      "utcDate": "2026-12-02T19:30:00Z",
-      "status": "TIMED",
-      "homeTeam": "Chelsea",
-      "awayTeam": "Crystal Palace",
-      "score": {
-        "home": null,
-        "away": null
-      },
-      "forecast": {
-        "home_prob": 46,
-        "draw_prob": 26,
-        "away_prob": 28,
-        "tip": "1"
-      }
-    },
-    {
       "id": 560663,
       "competition": "Premier League",
       "utcDate": "2026-12-02T19:30:00Z",
@@ -92,12 +74,12 @@
       }
     },
     {
-      "id": 560671,
+      "id": 560665,
       "competition": "Premier League",
-      "utcDate": "2026-12-02T20:15:00Z",
+      "utcDate": "2026-12-02T19:30:00Z",
       "status": "TIMED",
-      "homeTeam": "Bournemouth",
-      "awayTeam": "Brighton Hove",
+      "homeTeam": "Chelsea",
+      "awayTeam": "Crystal Palace",
       "score": {
         "home": null,
         "away": null
@@ -116,6 +98,24 @@
       "status": "TIMED",
       "homeTeam": "Aston Villa",
       "awayTeam": "Everton",
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "forecast": {
+        "home_prob": 46,
+        "draw_prob": 26,
+        "away_prob": 28,
+        "tip": "1"
+      }
+    },
+    {
+      "id": 560671,
+      "competition": "Premier League",
+      "utcDate": "2026-12-02T20:15:00Z",
+      "status": "TIMED",
+      "homeTeam": "Bournemouth",
+      "awayTeam": "Brighton Hove",
       "score": {
         "home": null,
         "away": null
