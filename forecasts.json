@@ -1,103 +1,13 @@
 {
-  "updated_at": "2026-12-02T21:51:10.410371+00:00",
+  "updated_at": "2026-12-03T01:57:46.936970+00:00",
   "matches": [
     {
-      "id": 564855,
-      "competition": "Primera Division",
-      "utcDate": "2026-12-02T18:00:00Z",
-      "status": "FINISHED",
-      "homeTeam": "Real Sociedad",
-      "awayTeam": "Real Madrid",
-      "score": {
-        "home": 0,
-        "away": 4
-      },
-      "forecast": {
-        "home_prob": 46,
-        "draw_prob": 26,
-        "away_prob": 28,
-        "tip": "1"
-      }
-    },
-    {
-      "id": 560669,
-      "competition": "Premier League",
-      "utcDate": "2026-12-02T19:30:00Z",
-      "status": "FINISHED",
-      "homeTeam": "Man City",
-      "awayTeam": "Leeds United",
-      "score": {
-        "home": 2,
-        "away": 0
-      },
-      "forecast": {
-        "home_prob": 46,
-        "draw_prob": 26,
-        "away_prob": 28,
-        "tip": "1"
-      }
-    },
-    {
-      "id": 560664,
-      "competition": "Premier League",
-      "utcDate": "2026-12-02T19:30:00Z",
-      "status": "FINISHED",
-      "homeTeam": "Hull City",
-      "awayTeam": "Nottingham",
-      "score": {
-        "home": 1,
-        "away": 1
-      },
-      "forecast": {
-        "home_prob": 46,
-        "draw_prob": 26,
-        "away_prob": 28,
-        "tip": "1"
-      }
-    },
-    {
-      "id": 560663,
-      "competition": "Premier League",
-      "utcDate": "2026-12-02T19:30:00Z",
-      "status": "FINISHED",
-      "homeTeam": "Liverpool",
-      "awayTeam": "Sunderland",
-      "score": {
-        "home": 2,
-        "away": 1
-      },
-      "forecast": {
-        "home_prob": 46,
-        "draw_prob": 26,
-        "away_prob": 28,
-        "tip": "1"
-      }
-    },
-    {
-      "id": 560665,
-      "competition": "Premier League",
-      "utcDate": "2026-12-02T19:30:00Z",
-      "status": "FINISHED",
-      "homeTeam": "Chelsea",
-      "awayTeam": "Crystal Palace",
-      "score": {
-        "home": 2,
-        "away": 1
-      },
-      "forecast": {
-        "home_prob": 46,
-        "draw_prob": 26,
-        "away_prob": 28,
-        "tip": "1"
-      }
-    },
-    {
-      "id": 560671,
-      "competition": "Premier League",
-      "utcDate": "2026-12-02T20:15:00Z",
+      "id": 555114,
+      "competition": "Campeonato Brasileiro S\u00e9rie A",
+      "utcDate": "2026-12-03T00:30:00Z",
       "status": "IN_PLAY",
-      "homeTeam": "Bournemouth",
-      "awayTeam": "Brighton Hove",
+      "homeTeam": "Flamengo",
+      "awayTeam": "Chapecoense",
       "score": {
         "home": 0,
         "away": 0
@@ -110,30 +20,12 @@
       }
     },
     {
-      "id": 560666,
-      "competition": "Premier League",
-      "utcDate": "2026-12-02T20:15:00Z",
+      "id": 555110,
+      "competition": "Campeonato Brasileiro S\u00e9rie A",
+      "utcDate": "2026-12-03T00:30:00Z",
       "status": "IN_PLAY",
-      "homeTeam": "Aston Villa",
-      "awayTeam": "Everton",
-      "score": {
-        "home": 1,
-        "away": 1
-      },
-      "forecast": {
-        "home_prob": 46,
-        "draw_prob": 26,
-        "away_prob": 28,
-        "tip": "1"
-      }
-    },
-    {
-      "id": 560670,
-      "competition": "Premier League",
-      "utcDate": "2026-12-02T20:15:00Z",
-      "status": "IN_PLAY",
-      "homeTeam": "Newcastle",
-      "awayTeam": "Man United",
+      "homeTeam": "Paranaense",
+      "awayTeam": "S\u00e3o Paulo",
       "score": {
         "home": 1,
         "away": 0
@@ -146,12 +38,138 @@
       }
     },
     {
-      "id": 560667,
-      "competition": "Premier League",
-      "utcDate": "2026-12-02T20:15:00Z",
+      "id": 555116,
+      "competition": "Campeonato Brasileiro S\u00e9rie A",
+      "utcDate": "2026-12-03T00:30:00Z",
       "status": "IN_PLAY",
-      "homeTeam": "Brentford",
-      "awayTeam": "Arsenal",
+      "homeTeam": "Palmeiras",
+      "awayTeam": "Coritiba",
+      "score": {
+        "home": 0,
+        "away": 0
+      },
+      "forecast": {
+        "home_prob": 46,
+        "draw_prob": 26,
+        "away_prob": 28,
+        "tip": "1"
+      }
+    },
+    {
+      "id": 555112,
+      "competition": "Campeonato Brasileiro S\u00e9rie A",
+      "utcDate": "2026-12-03T00:30:00Z",
+      "status": "IN_PLAY",
+      "homeTeam": "Bragantino",
+      "awayTeam": "Fluminense",
+      "score": {
+        "home": 0,
+        "away": 0
+      },
+      "forecast": {
+        "home_prob": 46,
+        "draw_prob": 26,
+        "away_prob": 28,
+        "tip": "1"
+      }
+    },
+    {
+      "id": 555118,
+      "competition": "Campeonato Brasileiro S\u00e9rie A",
+      "utcDate": "2026-12-03T00:30:00Z",
+      "status": "IN_PLAY",
+      "homeTeam": "Santos",
+      "awayTeam": "Botafogo",
+      "score": {
+        "home": 3,
+        "away": 0
+      },
+      "forecast": {
+        "home_prob": 46,
+        "draw_prob": 26,
+        "away_prob": 28,
+        "tip": "1"
+      }
+    },
+    {
+      "id": 555119,
+      "competition": "Campeonato Brasileiro S\u00e9rie A",
+      "utcDate": "2026-12-03T00:30:00Z",
+      "status": "IN_PLAY",
+      "homeTeam": "Vasco da Gama",
+      "awayTeam": "Vit\u00f3ria",
+      "score": {
+        "home": 1,
+        "away": 0
+      },
+      "forecast": {
+        "home_prob": 46,
+        "draw_prob": 26,
+        "away_prob": 28,
+        "tip": "1"
+      }
+    },
+    {
+      "id": 555115,
+      "competition": "Campeonato Brasileiro S\u00e9rie A",
+      "utcDate": "2026-12-03T00:30:00Z",
+      "status": "IN_PLAY",
+      "homeTeam": "Gr\u00eamio",
+      "awayTeam": "Mirassol",
+      "score": {
+        "home": 0,
+        "away": 0
+      },
+      "forecast": {
+        "home_prob": 46,
+        "draw_prob": 26,
+        "away_prob": 28,
+        "tip": "1"
+      }
+    },
+    {
+      "id": 555111,
+      "competition": "Campeonato Brasileiro S\u00e9rie A",
+      "utcDate": "2026-12-03T00:30:00Z",
+      "status": "IN_PLAY",
+      "homeTeam": "Bahia",
+      "awayTeam": "Mineiro",
+      "score": {
+        "home": 1,
+        "away": 0
+      },
+      "forecast": {
+        "home_prob": 46,
+        "draw_prob": 26,
+        "away_prob": 28,
+        "tip": "1"
+      }
+    },
+    {
+      "id": 555117,
+      "competition": "Campeonato Brasileiro S\u00e9rie A",
+      "utcDate": "2026-12-03T00:30:00Z",
+      "status": "IN_PLAY",
+      "homeTeam": "Clube do Remo",
+      "awayTeam": "Corinthians",
+      "score": {
+        "home": 0,
+        "away": 0
+      },
+      "forecast": {
+        "home_prob": 46,
+        "draw_prob": 26,
+        "away_prob": 28,
+        "tip": "1"
+      }
+    },
+    {
+      "id": 555113,
+      "competition": "Campeonato Brasileiro S\u00e9rie A",
+      "utcDate": "2026-12-03T00:30:00Z",
+      "status": "IN_PLAY",
+      "homeTeam": "Cruzeiro",
+      "awayTeam": "Internacional",
       "score": {
         "home": 0,
         "away": 1
@@ -164,15 +182,15 @@
       }
     },
     {
-      "id": 564857,
-      "competition": "Primera Division",
-      "utcDate": "2026-12-02T20:30:00Z",
-      "status": "IN_PLAY",
-      "homeTeam": "Bar\u00e7a",
-      "awayTeam": "Atleti",
+      "id": 560662,
+      "competition": "Premier League",
+      "utcDate": "2026-12-03T20:00:00Z",
+      "status": "TIMED",
+      "homeTeam": "Tottenham",
+      "awayTeam": "Fulham",
       "score": {
-        "home": 2,
-        "away": 0
+        "home": null,
+        "away": null
       },
       "forecast": {
         "home_prob": 46,
