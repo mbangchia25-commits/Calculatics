@@ -1,16 +1,16 @@
 {
-  "updated_at": "2026-12-03T13:54:06.645346+00:00",
+  "updated_at": "2026-12-03T17:53:05.397333+00:00",
   "matches": [
     {
-      "id": 555116,
+      "id": 555113,
       "competition": "Campeonato Brasileiro S\u00e9rie A",
       "utcDate": "2026-12-03T00:30:00Z",
       "status": "FINISHED",
-      "homeTeam": "Palmeiras",
-      "awayTeam": "Coritiba",
+      "homeTeam": "Cruzeiro",
+      "awayTeam": "Internacional",
       "score": {
-        "home": 1,
-        "away": 1
+        "home": 3,
+        "away": 2
       },
       "forecast": {
         "home_prob": 46,
@@ -20,69 +20,15 @@
       }
     },
     {
-      "id": 555112,
+      "id": 555119,
       "competition": "Campeonato Brasileiro S\u00e9rie A",
       "utcDate": "2026-12-03T00:30:00Z",
       "status": "FINISHED",
-      "homeTeam": "Bragantino",
-      "awayTeam": "Fluminense",
+      "homeTeam": "Vasco da Gama",
+      "awayTeam": "Vit\u00f3ria",
       "score": {
-        "home": 2,
-        "away": 1
-      },
-      "forecast": {
-        "home_prob": 46,
-        "draw_prob": 26,
-        "away_prob": 28,
-        "tip": "1"
-      }
-    },
-    {
-      "id": 555118,
-      "competition": "Campeonato Brasileiro S\u00e9rie A",
-      "utcDate": "2026-12-03T00:30:00Z",
-      "status": "FINISHED",
-      "homeTeam": "Santos",
-      "awayTeam": "Botafogo",
-      "score": {
-        "home": 4,
+        "home": 3,
         "away": 0
-      },
-      "forecast": {
-        "home_prob": 46,
-        "draw_prob": 26,
-        "away_prob": 28,
-        "tip": "1"
-      }
-    },
-    {
-      "id": 555114,
-      "competition": "Campeonato Brasileiro S\u00e9rie A",
-      "utcDate": "2026-12-03T00:30:00Z",
-      "status": "FINISHED",
-      "homeTeam": "Flamengo",
-      "awayTeam": "Chapecoense",
-      "score": {
-        "home": 0,
-        "away": 0
-      },
-      "forecast": {
-        "home_prob": 46,
-        "draw_prob": 26,
-        "away_prob": 28,
-        "tip": "1"
-      }
-    },
-    {
-      "id": 555110,
-      "competition": "Campeonato Brasileiro S\u00e9rie A",
-      "utcDate": "2026-12-03T00:30:00Z",
-      "status": "FINISHED",
-      "homeTeam": "Paranaense",
-      "awayTeam": "S\u00e3o Paulo",
-      "score": {
-        "home": 1,
-        "away": 1
       },
       "forecast": {
         "home_prob": 46,
@@ -146,15 +92,15 @@
       }
     },
     {
-      "id": 555113,
+      "id": 555118,
       "competition": "Campeonato Brasileiro S\u00e9rie A",
       "utcDate": "2026-12-03T00:30:00Z",
       "status": "FINISHED",
-      "homeTeam": "Cruzeiro",
-      "awayTeam": "Internacional",
+      "homeTeam": "Santos",
+      "awayTeam": "Botafogo",
       "score": {
-        "home": 3,
-        "away": 2
+        "home": 4,
+        "away": 0
       },
       "forecast": {
         "home_prob": 46,
@@ -164,15 +110,69 @@
       }
     },
     {
-      "id": 555119,
+      "id": 555114,
       "competition": "Campeonato Brasileiro S\u00e9rie A",
       "utcDate": "2026-12-03T00:30:00Z",
       "status": "FINISHED",
-      "homeTeam": "Vasco da Gama",
-      "awayTeam": "Vit\u00f3ria",
+      "homeTeam": "Flamengo",
+      "awayTeam": "Chapecoense",
       "score": {
-        "home": 3,
+        "home": 0,
         "away": 0
+      },
+      "forecast": {
+        "home_prob": 46,
+        "draw_prob": 26,
+        "away_prob": 28,
+        "tip": "1"
+      }
+    },
+    {
+      "id": 555110,
+      "competition": "Campeonato Brasileiro S\u00e9rie A",
+      "utcDate": "2026-12-03T00:30:00Z",
+      "status": "FINISHED",
+      "homeTeam": "Paranaense",
+      "awayTeam": "S\u00e3o Paulo",
+      "score": {
+        "home": 1,
+        "away": 1
+      },
+      "forecast": {
+        "home_prob": 46,
+        "draw_prob": 26,
+        "away_prob": 28,
+        "tip": "1"
+      }
+    },
+    {
+      "id": 555116,
+      "competition": "Campeonato Brasileiro S\u00e9rie A",
+      "utcDate": "2026-12-03T00:30:00Z",
+      "status": "FINISHED",
+      "homeTeam": "Palmeiras",
+      "awayTeam": "Coritiba",
+      "score": {
+        "home": 1,
+        "away": 1
+      },
+      "forecast": {
+        "home_prob": 46,
+        "draw_prob": 26,
+        "away_prob": 28,
+        "tip": "1"
+      }
+    },
+    {
+      "id": 555112,
+      "competition": "Campeonato Brasileiro S\u00e9rie A",
+      "utcDate": "2026-12-03T00:30:00Z",
+      "status": "FINISHED",
+      "homeTeam": "Bragantino",
+      "awayTeam": "Fluminense",
+      "score": {
+        "home": 2,
+        "away": 1
       },
       "forecast": {
         "home_prob": 46,
