@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04T01:58:09.053539+00:00",
+  "updated_at": "2026-12-04T05:01:54.291138+00:00",
   "matches": [
     {
       "id": 558812,
@@ -38,12 +38,12 @@
       }
     },
     {
-      "id": 558502,
-      "competition": "Serie A",
+      "id": 559609,
+      "competition": "Ligue 1",
       "utcDate": "2026-12-04T19:45:00Z",
       "status": "TIMED",
-      "homeTeam": "Bologna",
-      "awayTeam": "Roma",
+      "homeTeam": "Toulouse",
+      "awayTeam": "PSG",
       "score": {
         "home": null,
         "away": null
@@ -56,12 +56,12 @@
       }
     },
     {
-      "id": 559609,
-      "competition": "Ligue 1",
+      "id": 558502,
+      "competition": "Serie A",
       "utcDate": "2026-12-04T19:45:00Z",
       "status": "TIMED",
-      "homeTeam": "Toulouse",
-      "awayTeam": "PSG",
+      "homeTeam": "Bologna",
+      "awayTeam": "Roma",
       "score": {
         "home": null,
         "away": null
