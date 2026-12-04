@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04T08:58:10.189515+00:00",
+  "updated_at": "2026-12-04T13:06:15.098565+00:00",
   "matches": [
     {
       "id": 558812,
@@ -38,24 +38,6 @@
       }
     },
     {
-      "id": 558502,
-      "competition": "Serie A",
-      "utcDate": "2026-12-04T19:45:00Z",
-      "status": "TIMED",
-      "homeTeam": "Bologna",
-      "awayTeam": "Roma",
-      "score": {
-        "home": null,
-        "away": null
-      },
-      "forecast": {
-        "home_prob": 46,
-        "draw_prob": 26,
-        "away_prob": 28,
-        "tip": "1"
-      }
-    },
-    {
       "id": 559609,
       "competition": "Ligue 1",
       "utcDate": "2026-12-04T19:45:00Z",
@@ -74,12 +56,12 @@
       }
     },
     {
-      "id": 561979,
-      "competition": "Championship",
-      "utcDate": "2026-12-04T20:00:00Z",
-      "status": "SCHEDULED",
-      "homeTeam": "Sheffield Utd",
-      "awayTeam": "West Ham",
+      "id": 558502,
+      "competition": "Serie A",
+      "utcDate": "2026-12-04T19:45:00Z",
+      "status": "TIMED",
+      "homeTeam": "Bologna",
+      "awayTeam": "Roma",
       "score": {
         "home": null,
         "away": null
@@ -98,6 +80,24 @@
       "status": "TIMED",
       "homeTeam": "Alav\u00e9s",
       "awayTeam": "Espanyol",
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "forecast": {
+        "home_prob": 46,
+        "draw_prob": 26,
+        "away_prob": 28,
+        "tip": "1"
+      }
+    },
+    {
+      "id": 561979,
+      "competition": "Championship",
+      "utcDate": "2026-12-04T20:00:00Z",
+      "status": "SCHEDULED",
+      "homeTeam": "Sheffield Utd",
+      "awayTeam": "West Ham",
       "score": {
         "home": null,
         "away": null
