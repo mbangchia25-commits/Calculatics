@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06T04:55:21.695124+00:00",
+  "updated_at": "2026-12-06T08:43:02.994952+00:00",
   "matches": [
     {
       "id": 558815,
@@ -110,6 +110,24 @@
       }
     },
     {
+      "id": 560681,
+      "competition": "Premier League",
+      "utcDate": "2026-12-06T14:00:00Z",
+      "status": "TIMED",
+      "homeTeam": "Everton",
+      "awayTeam": "Fulham",
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "forecast": {
+        "home_prob": 46,
+        "draw_prob": 26,
+        "away_prob": 28,
+        "tip": "1"
+      }
+    },
+    {
       "id": 560675,
       "competition": "Premier League",
       "utcDate": "2026-12-06T14:00:00Z",
@@ -152,24 +170,6 @@
       "status": "TIMED",
       "homeTeam": "Lazio",
       "awayTeam": "Atalanta",
-      "score": {
-        "home": null,
-        "away": null
-      },
-      "forecast": {
-        "home_prob": 46,
-        "draw_prob": 26,
-        "away_prob": 28,
-        "tip": "1"
-      }
-    },
-    {
-      "id": 560681,
-      "competition": "Premier League",
-      "utcDate": "2026-12-06T14:00:00Z",
-      "status": "TIMED",
-      "homeTeam": "Everton",
-      "awayTeam": "Fulham",
       "score": {
         "home": null,
         "away": null
