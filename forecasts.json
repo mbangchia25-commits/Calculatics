@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06T00:48:05.369280+00:00",
+  "updated_at": "2026-12-06T04:55:21.695124+00:00",
   "matches": [
     {
       "id": 558815,
@@ -110,24 +110,6 @@
       }
     },
     {
-      "id": 560681,
-      "competition": "Premier League",
-      "utcDate": "2026-12-06T14:00:00Z",
-      "status": "TIMED",
-      "homeTeam": "Everton",
-      "awayTeam": "Fulham",
-      "score": {
-        "home": null,
-        "away": null
-      },
-      "forecast": {
-        "home_prob": 46,
-        "draw_prob": 26,
-        "away_prob": 28,
-        "tip": "1"
-      }
-    },
-    {
       "id": 560675,
       "competition": "Premier League",
       "utcDate": "2026-12-06T14:00:00Z",
@@ -182,6 +164,24 @@
       }
     },
     {
+      "id": 560681,
+      "competition": "Premier League",
+      "utcDate": "2026-12-06T14:00:00Z",
+      "status": "TIMED",
+      "homeTeam": "Everton",
+      "awayTeam": "Fulham",
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "forecast": {
+        "home_prob": 46,
+        "draw_prob": 26,
+        "away_prob": 28,
+        "tip": "1"
+      }
+    },
+    {
       "id": 565876,
       "competition": "Bundesliga",
       "utcDate": "2026-12-06T14:30:00Z",
@@ -218,12 +218,12 @@
       }
     },
     {
-      "id": 567371,
+      "id": 567366,
       "competition": "Primeira Liga",
       "utcDate": "2026-12-06T15:30:00Z",
       "status": "TIMED",
-      "homeTeam": "Rio Ave",
-      "awayTeam": "Casa Pia",
+      "homeTeam": "Amadora",
+      "awayTeam": "Gil Vicente",
       "score": {
         "home": null,
         "away": null
@@ -236,12 +236,12 @@
       }
     },
     {
-      "id": 567366,
+      "id": 567371,
       "competition": "Primeira Liga",
       "utcDate": "2026-12-06T15:30:00Z",
       "status": "TIMED",
-      "homeTeam": "Amadora",
-      "awayTeam": "Gil Vicente",
+      "homeTeam": "Rio Ave",
+      "awayTeam": "Casa Pia",
       "score": {
         "home": null,
         "away": null
