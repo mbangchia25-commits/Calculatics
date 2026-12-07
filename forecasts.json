@@ -1,16 +1,16 @@
 {
-  "updated_at": "2026-12-07T16:55:55.142438+00:00",
+  "updated_at": "2026-12-07T20:48:41.819649+00:00",
   "matches": [
     {
       "id": 558506,
       "competition": "Serie A",
       "utcDate": "2026-12-07T17:30:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "homeTeam": "Venezia FC",
       "awayTeam": "Sassuolo",
       "score": {
-        "home": null,
-        "away": null
+        "home": 2,
+        "away": 1
       },
       "forecast": {
         "home_prob": 46,
@@ -23,12 +23,12 @@
       "id": 558503,
       "competition": "Serie A",
       "utcDate": "2026-12-07T19:45:00Z",
-      "status": "TIMED",
+      "status": "IN_PLAY",
       "homeTeam": "Fiorentina",
       "awayTeam": "Cagliari",
       "score": {
-        "home": null,
-        "away": null
+        "home": 2,
+        "away": 1
       },
       "forecast": {
         "home_prob": 46,
@@ -41,12 +41,12 @@
       "id": 564769,
       "competition": "Primera Division",
       "utcDate": "2026-12-07T20:00:00Z",
-      "status": "TIMED",
+      "status": "IN_PLAY",
       "homeTeam": "Sevilla FC",
       "awayTeam": "M\u00e1laga",
       "score": {
-        "home": null,
-        "away": null
+        "home": 2,
+        "away": 1
       },
       "forecast": {
         "home_prob": 46,
@@ -59,12 +59,12 @@
       "id": 567367,
       "competition": "Primeira Liga",
       "utcDate": "2026-12-07T20:15:00Z",
-      "status": "TIMED",
+      "status": "IN_PLAY",
       "homeTeam": "Alverca",
       "awayTeam": "Moreirense",
       "score": {
-        "home": null,
-        "away": null
+        "home": 0,
+        "away": 0
       },
       "forecast": {
         "home_prob": 46,
