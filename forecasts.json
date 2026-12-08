@@ -1,16 +1,16 @@
 {
-  "updated_at": "2026-12-07T20:48:41.819649+00:00",
+  "updated_at": "2026-12-08T00:55:10.722273+00:00",
   "matches": [
     {
-      "id": 558506,
-      "competition": "Serie A",
-      "utcDate": "2026-12-07T17:30:00Z",
-      "status": "FINISHED",
-      "homeTeam": "Venezia FC",
-      "awayTeam": "Sassuolo",
+      "id": 575414,
+      "competition": "UEFA Champions League",
+      "utcDate": "2026-12-08T17:45:00Z",
+      "status": "TIMED",
+      "homeTeam": "Viking",
+      "awayTeam": "Feyenoord",
       "score": {
-        "home": 2,
-        "away": 1
+        "home": null,
+        "away": null
       },
       "forecast": {
         "home_prob": 46,
@@ -20,15 +20,15 @@
       }
     },
     {
-      "id": 558503,
-      "competition": "Serie A",
-      "utcDate": "2026-12-07T19:45:00Z",
-      "status": "IN_PLAY",
-      "homeTeam": "Fiorentina",
-      "awayTeam": "Cagliari",
+      "id": 575413,
+      "competition": "UEFA Champions League",
+      "utcDate": "2026-12-08T17:45:00Z",
+      "status": "TIMED",
+      "homeTeam": "Villarreal",
+      "awayTeam": "Sabah FK",
       "score": {
-        "home": 2,
-        "away": 1
+        "home": null,
+        "away": null
       },
       "forecast": {
         "home_prob": 46,
@@ -38,15 +38,15 @@
       }
     },
     {
-      "id": 564769,
-      "competition": "Primera Division",
-      "utcDate": "2026-12-07T20:00:00Z",
-      "status": "IN_PLAY",
-      "homeTeam": "Sevilla FC",
-      "awayTeam": "M\u00e1laga",
+      "id": 561992,
+      "competition": "Championship",
+      "utcDate": "2026-12-08T19:45:00Z",
+      "status": "SCHEDULED",
+      "homeTeam": "Wrexham",
+      "awayTeam": "Charlton",
       "score": {
-        "home": 2,
-        "away": 1
+        "home": null,
+        "away": null
       },
       "forecast": {
         "home_prob": 46,
@@ -56,15 +56,249 @@
       }
     },
     {
-      "id": 567367,
-      "competition": "Primeira Liga",
-      "utcDate": "2026-12-07T20:15:00Z",
-      "status": "IN_PLAY",
-      "homeTeam": "Alverca",
-      "awayTeam": "Moreirense",
+      "id": 561994,
+      "competition": "Championship",
+      "utcDate": "2026-12-08T19:45:00Z",
+      "status": "SCHEDULED",
+      "homeTeam": "Swansea",
+      "awayTeam": "Bolton",
       "score": {
-        "home": 0,
-        "away": 0
+        "home": null,
+        "away": null
+      },
+      "forecast": {
+        "home_prob": 46,
+        "draw_prob": 26,
+        "away_prob": 28,
+        "tip": "1"
+      }
+    },
+    {
+      "id": 561990,
+      "competition": "Championship",
+      "utcDate": "2026-12-08T19:45:00Z",
+      "status": "SCHEDULED",
+      "homeTeam": "Blackburn",
+      "awayTeam": "Norwich",
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "forecast": {
+        "home_prob": 46,
+        "draw_prob": 26,
+        "away_prob": 28,
+        "tip": "1"
+      }
+    },
+    {
+      "id": 561991,
+      "competition": "Championship",
+      "utcDate": "2026-12-08T19:45:00Z",
+      "status": "SCHEDULED",
+      "homeTeam": "West Brom",
+      "awayTeam": "Cardiff",
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "forecast": {
+        "home_prob": 46,
+        "draw_prob": 26,
+        "away_prob": 28,
+        "tip": "1"
+      }
+    },
+    {
+      "id": 561993,
+      "competition": "Championship",
+      "utcDate": "2026-12-08T19:45:00Z",
+      "status": "SCHEDULED",
+      "homeTeam": "Millwall",
+      "awayTeam": "Sheffield Utd",
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "forecast": {
+        "home_prob": 46,
+        "draw_prob": 26,
+        "away_prob": 28,
+        "tip": "1"
+      }
+    },
+    {
+      "id": 561995,
+      "competition": "Championship",
+      "utcDate": "2026-12-08T19:45:00Z",
+      "status": "SCHEDULED",
+      "homeTeam": "QPR",
+      "awayTeam": "Wolverhampton",
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "forecast": {
+        "home_prob": 46,
+        "draw_prob": 26,
+        "away_prob": 28,
+        "tip": "1"
+      }
+    },
+    {
+      "id": 575420,
+      "competition": "UEFA Champions League",
+      "utcDate": "2026-12-08T20:00:00Z",
+      "status": "TIMED",
+      "homeTeam": "Man United",
+      "awayTeam": "RB Leipzig",
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "forecast": {
+        "home_prob": 46,
+        "draw_prob": 26,
+        "away_prob": 28,
+        "tip": "1"
+      }
+    },
+    {
+      "id": 561996,
+      "competition": "Championship",
+      "utcDate": "2026-12-08T20:00:00Z",
+      "status": "SCHEDULED",
+      "homeTeam": "Birmingham",
+      "awayTeam": "Watford",
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "forecast": {
+        "home_prob": 46,
+        "draw_prob": 26,
+        "away_prob": 28,
+        "tip": "1"
+      }
+    },
+    {
+      "id": 575416,
+      "competition": "UEFA Champions League",
+      "utcDate": "2026-12-08T20:00:00Z",
+      "status": "TIMED",
+      "homeTeam": "Aston Villa",
+      "awayTeam": "PSG",
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "forecast": {
+        "home_prob": 46,
+        "draw_prob": 26,
+        "away_prob": 28,
+        "tip": "1"
+      }
+    },
+    {
+      "id": 575418,
+      "competition": "UEFA Champions League",
+      "utcDate": "2026-12-08T20:00:00Z",
+      "status": "TIMED",
+      "homeTeam": "Napoli",
+      "awayTeam": "Club Brugge",
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "forecast": {
+        "home_prob": 46,
+        "draw_prob": 26,
+        "away_prob": 28,
+        "tip": "1"
+      }
+    },
+    {
+      "id": 575421,
+      "competition": "UEFA Champions League",
+      "utcDate": "2026-12-08T20:00:00Z",
+      "status": "TIMED",
+      "homeTeam": "PAE AEK",
+      "awayTeam": "Galatasaray",
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "forecast": {
+        "home_prob": 46,
+        "draw_prob": 26,
+        "away_prob": 28,
+        "tip": "1"
+      }
+    },
+    {
+      "id": 575417,
+      "competition": "UEFA Champions League",
+      "utcDate": "2026-12-08T20:00:00Z",
+      "status": "TIMED",
+      "homeTeam": "Bayern",
+      "awayTeam": "Slavia Praha",
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "forecast": {
+        "home_prob": 46,
+        "draw_prob": 26,
+        "away_prob": 28,
+        "tip": "1"
+      }
+    },
+    {
+      "id": 561989,
+      "competition": "Championship",
+      "utcDate": "2026-12-08T20:00:00Z",
+      "status": "SCHEDULED",
+      "homeTeam": "West Ham",
+      "awayTeam": "Middlesbrough",
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "forecast": {
+        "home_prob": 46,
+        "draw_prob": 26,
+        "away_prob": 28,
+        "tip": "1"
+      }
+    },
+    {
+      "id": 575419,
+      "competition": "UEFA Champions League",
+      "utcDate": "2026-12-08T20:00:00Z",
+      "status": "TIMED",
+      "homeTeam": "Roma",
+      "awayTeam": "Sporting CP",
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "forecast": {
+        "home_prob": 46,
+        "draw_prob": 26,
+        "away_prob": 28,
+        "tip": "1"
+      }
+    },
+    {
+      "id": 575415,
+      "competition": "UEFA Champions League",
+      "utcDate": "2026-12-08T20:00:00Z",
+      "status": "TIMED",
+      "homeTeam": "Bar\u00e7a",
+      "awayTeam": "Man City",
+      "score": {
+        "home": null,
+        "away": null
       },
       "forecast": {
         "home_prob": 46,
