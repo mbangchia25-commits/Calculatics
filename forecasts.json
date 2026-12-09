@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-09T01:00:23.732379+00:00",
+  "updated_at": "2026-12-09T05:20:29.572700+00:00",
   "matches": [
     {
-      "id": 575422,
+      "id": 575423,
       "competition": "UEFA Champions League",
       "utcDate": "2026-12-09T17:45:00Z",
       "status": "TIMED",
-      "homeTeam": "Real Betis",
-      "awayTeam": "Como 1907",
+      "homeTeam": "Sl. Bratislava",
+      "awayTeam": "Shaktar",
       "score": {
         "home": null,
         "away": null
@@ -20,12 +20,12 @@
       }
     },
     {
-      "id": 575423,
+      "id": 575422,
       "competition": "UEFA Champions League",
       "utcDate": "2026-12-09T17:45:00Z",
       "status": "TIMED",
-      "homeTeam": "Sl. Bratislava",
-      "awayTeam": "Shaktar",
+      "homeTeam": "Real Betis",
+      "awayTeam": "Como 1907",
       "score": {
         "home": null,
         "away": null
@@ -56,12 +56,12 @@
       }
     },
     {
-      "id": 562000,
+      "id": 561999,
       "competition": "Championship",
       "utcDate": "2026-12-09T19:45:00Z",
       "status": "SCHEDULED",
-      "homeTeam": "Derby County",
-      "awayTeam": "Bristol City",
+      "homeTeam": "Lincoln City",
+      "awayTeam": "Stoke",
       "score": {
         "home": null,
         "away": null
@@ -92,84 +92,12 @@
       }
     },
     {
-      "id": 561999,
+      "id": 562000,
       "competition": "Championship",
       "utcDate": "2026-12-09T19:45:00Z",
       "status": "SCHEDULED",
-      "homeTeam": "Lincoln City",
-      "awayTeam": "Stoke",
-      "score": {
-        "home": null,
-        "away": null
-      },
-      "forecast": {
-        "home_prob": 46,
-        "draw_prob": 26,
-        "away_prob": 28,
-        "tip": "1"
-      }
-    },
-    {
-      "id": 575317,
-      "competition": "UEFA Champions League",
-      "utcDate": "2026-12-09T20:00:00Z",
-      "status": "TIMED",
-      "homeTeam": "LASK",
-      "awayTeam": "Fenerbah\u00e7e",
-      "score": {
-        "home": null,
-        "away": null
-      },
-      "forecast": {
-        "home_prob": 46,
-        "draw_prob": 26,
-        "away_prob": 28,
-        "tip": "1"
-      }
-    },
-    {
-      "id": 575286,
-      "competition": "UEFA Champions League",
-      "utcDate": "2026-12-09T20:00:00Z",
-      "status": "TIMED",
-      "homeTeam": "Dortmund",
-      "awayTeam": "Inter",
-      "score": {
-        "home": null,
-        "away": null
-      },
-      "forecast": {
-        "home_prob": 46,
-        "draw_prob": 26,
-        "away_prob": 28,
-        "tip": "1"
-      }
-    },
-    {
-      "id": 575295,
-      "competition": "UEFA Champions League",
-      "utcDate": "2026-12-09T20:00:00Z",
-      "status": "TIMED",
-      "homeTeam": "Liverpool",
-      "awayTeam": "Porto",
-      "score": {
-        "home": null,
-        "away": null
-      },
-      "forecast": {
-        "home_prob": 46,
-        "draw_prob": 26,
-        "away_prob": 28,
-        "tip": "1"
-      }
-    },
-    {
-      "id": 575315,
-      "competition": "UEFA Champions League",
-      "utcDate": "2026-12-09T20:00:00Z",
-      "status": "TIMED",
-      "homeTeam": "RC Lens",
-      "awayTeam": "Bod\u00f8/Glimt",
+      "homeTeam": "Derby County",
+      "awayTeam": "Bristol City",
       "score": {
         "home": null,
         "away": null
@@ -242,6 +170,78 @@
       "status": "TIMED",
       "homeTeam": "PSV",
       "awayTeam": "Atleti",
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "forecast": {
+        "home_prob": 46,
+        "draw_prob": 26,
+        "away_prob": 28,
+        "tip": "1"
+      }
+    },
+    {
+      "id": 575315,
+      "competition": "UEFA Champions League",
+      "utcDate": "2026-12-09T20:00:00Z",
+      "status": "TIMED",
+      "homeTeam": "RC Lens",
+      "awayTeam": "Bod\u00f8/Glimt",
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "forecast": {
+        "home_prob": 46,
+        "draw_prob": 26,
+        "away_prob": 28,
+        "tip": "1"
+      }
+    },
+    {
+      "id": 575317,
+      "competition": "UEFA Champions League",
+      "utcDate": "2026-12-09T20:00:00Z",
+      "status": "TIMED",
+      "homeTeam": "LASK",
+      "awayTeam": "Fenerbah\u00e7e",
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "forecast": {
+        "home_prob": 46,
+        "draw_prob": 26,
+        "away_prob": 28,
+        "tip": "1"
+      }
+    },
+    {
+      "id": 575286,
+      "competition": "UEFA Champions League",
+      "utcDate": "2026-12-09T20:00:00Z",
+      "status": "TIMED",
+      "homeTeam": "Dortmund",
+      "awayTeam": "Inter",
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "forecast": {
+        "home_prob": 46,
+        "draw_prob": 26,
+        "away_prob": 28,
+        "tip": "1"
+      }
+    },
+    {
+      "id": 575295,
+      "competition": "UEFA Champions League",
+      "utcDate": "2026-12-09T20:00:00Z",
+      "status": "TIMED",
+      "homeTeam": "Liverpool",
+      "awayTeam": "Porto",
       "score": {
         "home": null,
         "away": null
