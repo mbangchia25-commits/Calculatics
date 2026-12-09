@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09T09:47:24.366361+00:00",
+  "updated_at": "2026-12-09T13:19:25.983650+00:00",
   "matches": [
     {
       "id": 575422,
@@ -56,24 +56,6 @@
       }
     },
     {
-      "id": 562000,
-      "competition": "Championship",
-      "utcDate": "2026-12-09T19:45:00Z",
-      "status": "SCHEDULED",
-      "homeTeam": "Derby County",
-      "awayTeam": "Bristol City",
-      "score": {
-        "home": null,
-        "away": null
-      },
-      "forecast": {
-        "home_prob": 46,
-        "draw_prob": 26,
-        "away_prob": 28,
-        "tip": "1"
-      }
-    },
-    {
       "id": 561998,
       "competition": "Championship",
       "utcDate": "2026-12-09T19:45:00Z",
@@ -92,12 +74,12 @@
       }
     },
     {
-      "id": 561999,
+      "id": 562000,
       "competition": "Championship",
       "utcDate": "2026-12-09T19:45:00Z",
       "status": "SCHEDULED",
-      "homeTeam": "Lincoln City",
-      "awayTeam": "Stoke",
+      "homeTeam": "Derby County",
+      "awayTeam": "Bristol City",
       "score": {
         "home": null,
         "away": null
@@ -110,12 +92,12 @@
       }
     },
     {
-      "id": 575295,
-      "competition": "UEFA Champions League",
-      "utcDate": "2026-12-09T20:00:00Z",
-      "status": "TIMED",
-      "homeTeam": "Liverpool",
-      "awayTeam": "Porto",
+      "id": 561999,
+      "competition": "Championship",
+      "utcDate": "2026-12-09T19:45:00Z",
+      "status": "SCHEDULED",
+      "homeTeam": "Lincoln City",
+      "awayTeam": "Stoke",
       "score": {
         "home": null,
         "away": null
@@ -164,12 +146,12 @@
       }
     },
     {
-      "id": 575315,
+      "id": 575295,
       "competition": "UEFA Champions League",
       "utcDate": "2026-12-09T20:00:00Z",
       "status": "TIMED",
-      "homeTeam": "RC Lens",
-      "awayTeam": "Bod\u00f8/Glimt",
+      "homeTeam": "Liverpool",
+      "awayTeam": "Porto",
       "score": {
         "home": null,
         "away": null
@@ -242,6 +224,24 @@
       "status": "TIMED",
       "homeTeam": "PSV",
       "awayTeam": "Atleti",
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "forecast": {
+        "home_prob": 46,
+        "draw_prob": 26,
+        "away_prob": 28,
+        "tip": "1"
+      }
+    },
+    {
+      "id": 575315,
+      "competition": "UEFA Champions League",
+      "utcDate": "2026-12-09T20:00:00Z",
+      "status": "TIMED",
+      "homeTeam": "RC Lens",
+      "awayTeam": "Bod\u00f8/Glimt",
       "score": {
         "home": null,
         "away": null
