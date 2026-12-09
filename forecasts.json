@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09T13:19:25.983650+00:00",
+  "updated_at": "2026-12-09T17:20:44.075169+00:00",
   "matches": [
     {
       "id": 575422,
@@ -41,7 +41,7 @@
       "id": 564698,
       "competition": "Primera Division",
       "utcDate": "2026-12-09T19:00:00Z",
-      "status": "TIMED",
+      "status": "CANCELLED",
       "homeTeam": "Rayo Vallecano",
       "awayTeam": "Athletic",
       "score": {
@@ -110,24 +110,6 @@
       }
     },
     {
-      "id": 575317,
-      "competition": "UEFA Champions League",
-      "utcDate": "2026-12-09T20:00:00Z",
-      "status": "TIMED",
-      "homeTeam": "LASK",
-      "awayTeam": "Fenerbah\u00e7e",
-      "score": {
-        "home": null,
-        "away": null
-      },
-      "forecast": {
-        "home_prob": 46,
-        "draw_prob": 26,
-        "away_prob": 28,
-        "tip": "1"
-      }
-    },
-    {
       "id": 575286,
       "competition": "UEFA Champions League",
       "utcDate": "2026-12-09T20:00:00Z",
@@ -164,12 +146,12 @@
       }
     },
     {
-      "id": 575280,
+      "id": 575317,
       "competition": "UEFA Champions League",
       "utcDate": "2026-12-09T20:00:00Z",
       "status": "TIMED",
-      "homeTeam": "Arsenal",
-      "awayTeam": "Real Madrid",
+      "homeTeam": "LASK",
+      "awayTeam": "Fenerbah\u00e7e",
       "score": {
         "home": null,
         "away": null
@@ -242,6 +224,24 @@
       "status": "TIMED",
       "homeTeam": "RC Lens",
       "awayTeam": "Bod\u00f8/Glimt",
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "forecast": {
+        "home_prob": 46,
+        "draw_prob": 26,
+        "away_prob": 28,
+        "tip": "1"
+      }
+    },
+    {
+      "id": 575280,
+      "competition": "UEFA Champions League",
+      "utcDate": "2026-12-09T20:00:00Z",
+      "status": "TIMED",
+      "homeTeam": "Arsenal",
+      "awayTeam": "Real Madrid",
       "score": {
         "home": null,
         "away": null
