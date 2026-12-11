@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11T05:27:58.733447+00:00",
+  "updated_at": "2026-12-11T09:40:51.089085+00:00",
   "matches": [
     {
       "id": 565888,
@@ -20,12 +20,12 @@
       }
     },
     {
-      "id": 558491,
-      "competition": "Serie A",
+      "id": 559602,
+      "competition": "Ligue 1",
       "utcDate": "2026-12-11T19:45:00Z",
       "status": "TIMED",
-      "homeTeam": "Udinese",
-      "awayTeam": "Frosinone",
+      "homeTeam": "Auxerre",
+      "awayTeam": "Toulouse",
       "score": {
         "home": null,
         "away": null
@@ -38,12 +38,12 @@
       }
     },
     {
-      "id": 559602,
-      "competition": "Ligue 1",
+      "id": 558491,
+      "competition": "Serie A",
       "utcDate": "2026-12-11T19:45:00Z",
       "status": "TIMED",
-      "homeTeam": "Auxerre",
-      "awayTeam": "Toulouse",
+      "homeTeam": "Udinese",
+      "awayTeam": "Frosinone",
       "score": {
         "home": null,
         "away": null
