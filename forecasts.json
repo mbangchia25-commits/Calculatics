@@ -1,4 +1,113 @@
 {
-  "updated_at": "2026-12-10T21:02:04.032712+00:00",
-  "matches": []
+  "updated_at": "2026-12-11T01:09:58.627622+00:00",
+  "matches": [
+    {
+      "id": 565888,
+      "competition": "Bundesliga",
+      "utcDate": "2026-12-11T19:30:00Z",
+      "status": "TIMED",
+      "homeTeam": "HSV",
+      "awayTeam": "Schalke",
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "forecast": {
+        "home_prob": 46,
+        "draw_prob": 26,
+        "away_prob": 28,
+        "tip": "1"
+      }
+    },
+    {
+      "id": 558491,
+      "competition": "Serie A",
+      "utcDate": "2026-12-11T19:45:00Z",
+      "status": "TIMED",
+      "homeTeam": "Udinese",
+      "awayTeam": "Frosinone",
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "forecast": {
+        "home_prob": 46,
+        "draw_prob": 26,
+        "away_prob": 28,
+        "tip": "1"
+      }
+    },
+    {
+      "id": 559602,
+      "competition": "Ligue 1",
+      "utcDate": "2026-12-11T19:45:00Z",
+      "status": "TIMED",
+      "homeTeam": "Auxerre",
+      "awayTeam": "Toulouse",
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "forecast": {
+        "home_prob": 46,
+        "draw_prob": 26,
+        "away_prob": 28,
+        "tip": "1"
+      }
+    },
+    {
+      "id": 562006,
+      "competition": "Championship",
+      "utcDate": "2026-12-11T20:00:00Z",
+      "status": "SCHEDULED",
+      "homeTeam": "Bolton",
+      "awayTeam": "Wrexham",
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "forecast": {
+        "home_prob": 46,
+        "draw_prob": 26,
+        "away_prob": 28,
+        "tip": "1"
+      }
+    },
+    {
+      "id": 564783,
+      "competition": "Primera Division",
+      "utcDate": "2026-12-11T20:00:00Z",
+      "status": "TIMED",
+      "homeTeam": "Elche",
+      "awayTeam": "Sevilla FC",
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "forecast": {
+        "home_prob": 46,
+        "draw_prob": 26,
+        "away_prob": 28,
+        "tip": "1"
+      }
+    },
+    {
+      "id": 567375,
+      "competition": "Primeira Liga",
+      "utcDate": "2026-12-11T20:15:00Z",
+      "status": "TIMED",
+      "homeTeam": "Acad. Viseu",
+      "awayTeam": "Arouca",
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "forecast": {
+        "home_prob": 46,
+        "draw_prob": 26,
+        "away_prob": 28,
+        "tip": "1"
+      }
+    }
+  ]
 }
