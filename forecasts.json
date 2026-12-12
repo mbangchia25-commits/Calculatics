@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12T05:12:14.965561+00:00",
+  "updated_at": "2026-12-12T09:13:46.355159+00:00",
   "matches": [
     {
       "id": 562003,
@@ -92,12 +92,12 @@
       }
     },
     {
-      "id": 565887,
+      "id": 565884,
       "competition": "Bundesliga",
       "utcDate": "2026-12-12T14:30:00Z",
       "status": "TIMED",
-      "homeTeam": "Dortmund",
-      "awayTeam": "Augsburg",
+      "homeTeam": "SC Paderborn",
+      "awayTeam": "Elversberg",
       "score": {
         "home": null,
         "away": null
@@ -110,12 +110,12 @@
       }
     },
     {
-      "id": 565884,
+      "id": 565887,
       "competition": "Bundesliga",
       "utcDate": "2026-12-12T14:30:00Z",
       "status": "TIMED",
-      "homeTeam": "SC Paderborn",
-      "awayTeam": "Elversberg",
+      "homeTeam": "Dortmund",
+      "awayTeam": "Augsburg",
       "score": {
         "home": null,
         "away": null
@@ -152,24 +152,6 @@
       "status": "TIMED",
       "homeTeam": "Stuttgart",
       "awayTeam": "Union Berlin",
-      "score": {
-        "home": null,
-        "away": null
-      },
-      "forecast": {
-        "home_prob": 46,
-        "draw_prob": 26,
-        "away_prob": 28,
-        "tip": "1"
-      }
-    },
-    {
-      "id": 562009,
-      "competition": "Championship",
-      "utcDate": "2026-12-12T15:00:00Z",
-      "status": "SCHEDULED",
-      "homeTeam": "Portsmouth",
-      "awayTeam": "Birmingham",
       "score": {
         "home": null,
         "away": null
@@ -236,12 +218,12 @@
       }
     },
     {
-      "id": 560690,
-      "competition": "Premier League",
+      "id": 562009,
+      "competition": "Championship",
       "utcDate": "2026-12-12T15:00:00Z",
-      "status": "TIMED",
-      "homeTeam": "Liverpool",
-      "awayTeam": "Leeds United",
+      "status": "SCHEDULED",
+      "homeTeam": "Portsmouth",
+      "awayTeam": "Birmingham",
       "score": {
         "home": null,
         "away": null
@@ -332,6 +314,24 @@
       "status": "SCHEDULED",
       "homeTeam": "West Ham",
       "awayTeam": "Bristol City",
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "forecast": {
+        "home_prob": 46,
+        "draw_prob": 26,
+        "away_prob": 28,
+        "tip": "1"
+      }
+    },
+    {
+      "id": 560690,
+      "competition": "Premier League",
+      "utcDate": "2026-12-12T15:00:00Z",
+      "status": "TIMED",
+      "homeTeam": "Liverpool",
+      "awayTeam": "Leeds United",
       "score": {
         "home": null,
         "away": null
@@ -542,24 +542,6 @@
       }
     },
     {
-      "id": 559597,
-      "competition": "Ligue 1",
-      "utcDate": "2026-12-12T19:45:00Z",
-      "status": "TIMED",
-      "homeTeam": "Angers SCO",
-      "awayTeam": "Strasbourg",
-      "score": {
-        "home": null,
-        "away": null
-      },
-      "forecast": {
-        "home_prob": 46,
-        "draw_prob": 26,
-        "away_prob": 28,
-        "tip": "1"
-      }
-    },
-    {
       "id": 558490,
       "competition": "Serie A",
       "utcDate": "2026-12-12T19:45:00Z",
@@ -602,6 +584,24 @@
       "status": "TIMED",
       "homeTeam": "Nice",
       "awayTeam": "RC Lens",
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "forecast": {
+        "home_prob": 46,
+        "draw_prob": 26,
+        "away_prob": 28,
+        "tip": "1"
+      }
+    },
+    {
+      "id": 559597,
+      "competition": "Ligue 1",
+      "utcDate": "2026-12-12T19:45:00Z",
+      "status": "TIMED",
+      "homeTeam": "Angers SCO",
+      "awayTeam": "Strasbourg",
       "score": {
         "home": null,
         "away": null
