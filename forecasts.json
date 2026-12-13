@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13T01:22:10.290510+00:00",
+  "updated_at": "2026-12-13T05:54:36.692662+00:00",
   "matches": [
     {
       "id": 558805,
@@ -92,6 +92,42 @@
       }
     },
     {
+      "id": 558495,
+      "competition": "Serie A",
+      "utcDate": "2026-12-13T14:00:00Z",
+      "status": "TIMED",
+      "homeTeam": "Inter",
+      "awayTeam": "Torino",
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "forecast": {
+        "home_prob": 46,
+        "draw_prob": 26,
+        "away_prob": 28,
+        "tip": "1"
+      }
+    },
+    {
+      "id": 559601,
+      "competition": "Ligue 1",
+      "utcDate": "2026-12-13T14:00:00Z",
+      "status": "TIMED",
+      "homeTeam": "Lorient",
+      "awayTeam": "Lille",
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "forecast": {
+        "home_prob": 46,
+        "draw_prob": 26,
+        "away_prob": 28,
+        "tip": "1"
+      }
+    },
+    {
       "id": 560685,
       "competition": "Premier League",
       "utcDate": "2026-12-13T14:00:00Z",
@@ -164,42 +200,6 @@
       }
     },
     {
-      "id": 558495,
-      "competition": "Serie A",
-      "utcDate": "2026-12-13T14:00:00Z",
-      "status": "TIMED",
-      "homeTeam": "Inter",
-      "awayTeam": "Torino",
-      "score": {
-        "home": null,
-        "away": null
-      },
-      "forecast": {
-        "home_prob": 46,
-        "draw_prob": 26,
-        "away_prob": 28,
-        "tip": "1"
-      }
-    },
-    {
-      "id": 559601,
-      "competition": "Ligue 1",
-      "utcDate": "2026-12-13T14:00:00Z",
-      "status": "TIMED",
-      "homeTeam": "Lorient",
-      "awayTeam": "Lille",
-      "score": {
-        "home": null,
-        "away": null
-      },
-      "forecast": {
-        "home_prob": 46,
-        "draw_prob": 26,
-        "away_prob": 28,
-        "tip": "1"
-      }
-    },
-    {
       "id": 565889,
       "competition": "Bundesliga",
       "utcDate": "2026-12-13T14:30:00Z",
@@ -236,12 +236,12 @@
       }
     },
     {
-      "id": 567377,
+      "id": 567379,
       "competition": "Primeira Liga",
       "utcDate": "2026-12-13T15:30:00Z",
       "status": "TIMED",
-      "homeTeam": "Casa Pia",
-      "awayTeam": "CD Nacional",
+      "homeTeam": "Moreirense",
+      "awayTeam": "Famalic\u00e3o",
       "score": {
         "home": null,
         "away": null
@@ -254,12 +254,12 @@
       }
     },
     {
-      "id": 567379,
+      "id": 567377,
       "competition": "Primeira Liga",
       "utcDate": "2026-12-13T15:30:00Z",
       "status": "TIMED",
-      "homeTeam": "Moreirense",
-      "awayTeam": "Famalic\u00e3o",
+      "homeTeam": "Casa Pia",
+      "awayTeam": "CD Nacional",
       "score": {
         "home": null,
         "away": null
@@ -308,12 +308,12 @@
       }
     },
     {
-      "id": 565891,
-      "competition": "Bundesliga",
+      "id": 560687,
+      "competition": "Premier League",
       "utcDate": "2026-12-13T16:30:00Z",
       "status": "TIMED",
-      "homeTeam": "Hoffenheim",
-      "awayTeam": "Bayern",
+      "homeTeam": "Coventry City",
+      "awayTeam": "Aston Villa",
       "score": {
         "home": null,
         "away": null
@@ -326,12 +326,12 @@
       }
     },
     {
-      "id": 560687,
-      "competition": "Premier League",
+      "id": 565891,
+      "competition": "Bundesliga",
       "utcDate": "2026-12-13T16:30:00Z",
       "status": "TIMED",
-      "homeTeam": "Coventry City",
-      "awayTeam": "Aston Villa",
+      "homeTeam": "Hoffenheim",
+      "awayTeam": "Bayern",
       "score": {
         "home": null,
         "away": null
@@ -452,12 +452,12 @@
       }
     },
     {
-      "id": 559594,
-      "competition": "Ligue 1",
+      "id": 558489,
+      "competition": "Serie A",
       "utcDate": "2026-12-13T19:45:00Z",
       "status": "TIMED",
-      "homeTeam": "Olympique Lyon",
-      "awayTeam": "Marseille",
+      "homeTeam": "Napoli",
+      "awayTeam": "Milan",
       "score": {
         "home": null,
         "away": null
@@ -470,12 +470,12 @@
       }
     },
     {
-      "id": 558489,
-      "competition": "Serie A",
+      "id": 559594,
+      "competition": "Ligue 1",
       "utcDate": "2026-12-13T19:45:00Z",
       "status": "TIMED",
-      "homeTeam": "Napoli",
-      "awayTeam": "Milan",
+      "homeTeam": "Olympique Lyon",
+      "awayTeam": "Marseille",
       "score": {
         "home": null,
         "away": null
