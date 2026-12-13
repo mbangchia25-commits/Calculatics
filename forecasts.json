@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13T05:54:36.692662+00:00",
+  "updated_at": "2026-12-13T09:37:51.112191+00:00",
   "matches": [
     {
       "id": 558805,
@@ -92,12 +92,12 @@
       }
     },
     {
-      "id": 558495,
-      "competition": "Serie A",
+      "id": 559601,
+      "competition": "Ligue 1",
       "utcDate": "2026-12-13T14:00:00Z",
       "status": "TIMED",
-      "homeTeam": "Inter",
-      "awayTeam": "Torino",
+      "homeTeam": "Lorient",
+      "awayTeam": "Lille",
       "score": {
         "home": null,
         "away": null
@@ -110,12 +110,12 @@
       }
     },
     {
-      "id": 559601,
-      "competition": "Ligue 1",
+      "id": 558495,
+      "competition": "Serie A",
       "utcDate": "2026-12-13T14:00:00Z",
       "status": "TIMED",
-      "homeTeam": "Lorient",
-      "awayTeam": "Lille",
+      "homeTeam": "Inter",
+      "awayTeam": "Torino",
       "score": {
         "home": null,
         "away": null
