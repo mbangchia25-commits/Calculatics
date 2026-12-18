@@ -1,16 +1,16 @@
 {
-  "updated_at": "2026-12-18T17:21:31.557371+00:00",
+  "updated_at": "2026-12-18T23:20:01.797761+00:00",
   "matches": [
     {
       "id": 558482,
       "competition": "Serie A",
       "utcDate": "2026-12-18T17:30:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "homeTeam": "Frosinone",
       "awayTeam": "Lazio",
       "score": {
-        "home": null,
-        "away": null
+        "home": 2,
+        "away": 6
       },
       "forecast": {
         "home_prob": 46,
@@ -23,12 +23,12 @@
       "id": 558794,
       "competition": "Eredivisie",
       "utcDate": "2026-12-18T19:00:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "homeTeam": "Telstar",
       "awayTeam": "Willem II",
       "score": {
-        "home": null,
-        "away": null
+        "home": 2,
+        "away": 0
       },
       "forecast": {
         "home_prob": 46,
@@ -41,12 +41,12 @@
       "id": 565894,
       "competition": "Bundesliga",
       "utcDate": "2026-12-18T19:30:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "homeTeam": "Bayern",
       "awayTeam": "Bremen",
       "score": {
-        "home": null,
-        "away": null
+        "home": 2,
+        "away": 0
       },
       "forecast": {
         "home_prob": 46,
@@ -59,12 +59,12 @@
       "id": 558486,
       "competition": "Serie A",
       "utcDate": "2026-12-18T19:45:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "homeTeam": "Lecce",
       "awayTeam": "Inter",
       "score": {
-        "home": null,
-        "away": null
+        "home": 1,
+        "away": 5
       },
       "forecast": {
         "home_prob": 46,
@@ -77,12 +77,12 @@
       "id": 562021,
       "competition": "Championship",
       "utcDate": "2026-12-18T20:00:00Z",
-      "status": "SCHEDULED",
+      "status": "FINISHED",
       "homeTeam": "West Brom",
       "awayTeam": "Sheffield Utd",
       "score": {
-        "home": null,
-        "away": null
+        "home": 2,
+        "away": 0
       },
       "forecast": {
         "home_prob": 46,
