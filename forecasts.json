@@ -1,6 +1,42 @@
 {
-  "updated_at": "2026-12-19T03:47:24.044253+00:00",
+  "updated_at": "2026-12-19T09:51:26.075651+00:00",
   "matches": [
+    {
+      "id": 562022,
+      "competition": "Championship",
+      "utcDate": "2026-12-19T12:30:00Z",
+      "status": "SCHEDULED",
+      "homeTeam": "Birmingham",
+      "awayTeam": "West Ham",
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "forecast": {
+        "home_prob": 46,
+        "draw_prob": 26,
+        "away_prob": 28,
+        "tip": "1"
+      }
+    },
+    {
+      "id": 562024,
+      "competition": "Championship",
+      "utcDate": "2026-12-19T12:30:00Z",
+      "status": "SCHEDULED",
+      "homeTeam": "Watford",
+      "awayTeam": "Bolton",
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "forecast": {
+        "home_prob": 46,
+        "draw_prob": 26,
+        "away_prob": 28,
+        "tip": "1"
+      }
+    },
     {
       "id": 562014,
       "competition": "Championship",
@@ -74,42 +110,6 @@
       }
     },
     {
-      "id": 562024,
-      "competition": "Championship",
-      "utcDate": "2026-12-19T12:30:00Z",
-      "status": "SCHEDULED",
-      "homeTeam": "Watford",
-      "awayTeam": "Bolton",
-      "score": {
-        "home": null,
-        "away": null
-      },
-      "forecast": {
-        "home_prob": 46,
-        "draw_prob": 26,
-        "away_prob": 28,
-        "tip": "1"
-      }
-    },
-    {
-      "id": 562022,
-      "competition": "Championship",
-      "utcDate": "2026-12-19T12:30:00Z",
-      "status": "SCHEDULED",
-      "homeTeam": "Birmingham",
-      "awayTeam": "West Ham",
-      "score": {
-        "home": null,
-        "away": null
-      },
-      "forecast": {
-        "home_prob": 46,
-        "draw_prob": 26,
-        "away_prob": 28,
-        "tip": "1"
-      }
-    },
-    {
       "id": 564797,
       "competition": "Primera Division",
       "utcDate": "2026-12-19T13:00:00Z",
@@ -134,42 +134,6 @@
       "status": "TIMED",
       "homeTeam": "Sassuolo",
       "awayTeam": "Parma",
-      "score": {
-        "home": null,
-        "away": null
-      },
-      "forecast": {
-        "home_prob": 46,
-        "draw_prob": 26,
-        "away_prob": 28,
-        "tip": "1"
-      }
-    },
-    {
-      "id": 565896,
-      "competition": "Bundesliga",
-      "utcDate": "2026-12-19T14:30:00Z",
-      "status": "TIMED",
-      "homeTeam": "Leverkusen",
-      "awayTeam": "Frankfurt",
-      "score": {
-        "home": null,
-        "away": null
-      },
-      "forecast": {
-        "home_prob": 46,
-        "draw_prob": 26,
-        "away_prob": 28,
-        "tip": "1"
-      }
-    },
-    {
-      "id": 565899,
-      "competition": "Bundesliga",
-      "utcDate": "2026-12-19T14:30:00Z",
-      "status": "TIMED",
-      "homeTeam": "Mainz",
-      "awayTeam": "1. FC K\u00f6ln",
       "score": {
         "home": null,
         "away": null
@@ -218,12 +182,12 @@
       }
     },
     {
-      "id": 560698,
-      "competition": "Premier League",
-      "utcDate": "2026-12-19T15:00:00Z",
+      "id": 565896,
+      "competition": "Bundesliga",
+      "utcDate": "2026-12-19T14:30:00Z",
       "status": "TIMED",
-      "homeTeam": "Bournemouth",
-      "awayTeam": "Coventry City",
+      "homeTeam": "Leverkusen",
+      "awayTeam": "Frankfurt",
       "score": {
         "home": null,
         "away": null
@@ -236,48 +200,12 @@
       }
     },
     {
-      "id": 562018,
-      "competition": "Championship",
-      "utcDate": "2026-12-19T15:00:00Z",
-      "status": "SCHEDULED",
-      "homeTeam": "Derby County",
-      "awayTeam": "Lincoln City",
-      "score": {
-        "home": null,
-        "away": null
-      },
-      "forecast": {
-        "home_prob": 46,
-        "draw_prob": 26,
-        "away_prob": 28,
-        "tip": "1"
-      }
-    },
-    {
-      "id": 562020,
-      "competition": "Championship",
-      "utcDate": "2026-12-19T15:00:00Z",
-      "status": "SCHEDULED",
-      "homeTeam": "Southampton",
-      "awayTeam": "Blackburn",
-      "score": {
-        "home": null,
-        "away": null
-      },
-      "forecast": {
-        "home_prob": 46,
-        "draw_prob": 26,
-        "away_prob": 28,
-        "tip": "1"
-      }
-    },
-    {
-      "id": 562013,
-      "competition": "Championship",
-      "utcDate": "2026-12-19T15:00:00Z",
-      "status": "SCHEDULED",
-      "homeTeam": "Middlesbrough",
-      "awayTeam": "Portsmouth",
+      "id": 565899,
+      "competition": "Bundesliga",
+      "utcDate": "2026-12-19T14:30:00Z",
+      "status": "TIMED",
+      "homeTeam": "Mainz",
+      "awayTeam": "1. FC K\u00f6ln",
       "score": {
         "home": null,
         "away": null
@@ -380,6 +308,78 @@
       }
     },
     {
+      "id": 562013,
+      "competition": "Championship",
+      "utcDate": "2026-12-19T15:00:00Z",
+      "status": "SCHEDULED",
+      "homeTeam": "Middlesbrough",
+      "awayTeam": "Portsmouth",
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "forecast": {
+        "home_prob": 46,
+        "draw_prob": 26,
+        "away_prob": 28,
+        "tip": "1"
+      }
+    },
+    {
+      "id": 562020,
+      "competition": "Championship",
+      "utcDate": "2026-12-19T15:00:00Z",
+      "status": "SCHEDULED",
+      "homeTeam": "Southampton",
+      "awayTeam": "Blackburn",
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "forecast": {
+        "home_prob": 46,
+        "draw_prob": 26,
+        "away_prob": 28,
+        "tip": "1"
+      }
+    },
+    {
+      "id": 560698,
+      "competition": "Premier League",
+      "utcDate": "2026-12-19T15:00:00Z",
+      "status": "TIMED",
+      "homeTeam": "Bournemouth",
+      "awayTeam": "Coventry City",
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "forecast": {
+        "home_prob": 46,
+        "draw_prob": 26,
+        "away_prob": 28,
+        "tip": "1"
+      }
+    },
+    {
+      "id": 562018,
+      "competition": "Championship",
+      "utcDate": "2026-12-19T15:00:00Z",
+      "status": "SCHEDULED",
+      "homeTeam": "Derby County",
+      "awayTeam": "Lincoln City",
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "forecast": {
+        "home_prob": 46,
+        "draw_prob": 26,
+        "away_prob": 28,
+        "tip": "1"
+      }
+    },
+    {
       "id": 564791,
       "competition": "Primera Division",
       "utcDate": "2026-12-19T15:15:00Z",
@@ -434,12 +434,12 @@
       }
     },
     {
-      "id": 564792,
-      "competition": "Primera Division",
+      "id": 565898,
+      "competition": "Bundesliga",
       "utcDate": "2026-12-19T17:30:00Z",
       "status": "TIMED",
-      "homeTeam": "Osasuna",
-      "awayTeam": "Villarreal",
+      "homeTeam": "RB Leipzig",
+      "awayTeam": "Dortmund",
       "score": {
         "home": null,
         "away": null
@@ -470,12 +470,12 @@
       }
     },
     {
-      "id": 565898,
-      "competition": "Bundesliga",
+      "id": 564792,
+      "competition": "Primera Division",
       "utcDate": "2026-12-19T17:30:00Z",
       "status": "TIMED",
-      "homeTeam": "RB Leipzig",
-      "awayTeam": "Dortmund",
+      "homeTeam": "Osasuna",
+      "awayTeam": "Villarreal",
       "score": {
         "home": null,
         "away": null
