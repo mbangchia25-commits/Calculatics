@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T16:47:06.664557+00:00",
+  "updated_at": "2026-12-20T23:02:24.116153+00:00",
   "matches": [
     {
       "id": 558798,
@@ -203,12 +203,12 @@
       "id": 564794,
       "competition": "Primera Division",
       "utcDate": "2026-12-20T15:15:00Z",
-      "status": "IN_PLAY",
+      "status": "FINISHED",
       "homeTeam": "Celta",
       "awayTeam": "Atleti",
       "score": {
         "home": 0,
-        "away": 1
+        "away": 2
       },
       "forecast": {
         "home_prob": 46,
@@ -221,11 +221,11 @@
       "id": 567390,
       "competition": "Primeira Liga",
       "utcDate": "2026-12-20T15:30:00Z",
-      "status": "IN_PLAY",
+      "status": "FINISHED",
       "homeTeam": "CD Nacional",
       "awayTeam": "Moreirense",
       "score": {
-        "home": 0,
+        "home": 1,
         "away": 1
       },
       "forecast": {
@@ -239,7 +239,7 @@
       "id": 558796,
       "competition": "Eredivisie",
       "utcDate": "2026-12-20T15:45:00Z",
-      "status": "IN_PLAY",
+      "status": "FINISHED",
       "homeTeam": "Go Ahead",
       "awayTeam": "Ajax",
       "score": {
@@ -257,12 +257,12 @@
       "id": 565900,
       "competition": "Bundesliga",
       "utcDate": "2026-12-20T16:30:00Z",
-      "status": "IN_PLAY",
+      "status": "FINISHED",
       "homeTeam": "Union Berlin",
       "awayTeam": "Hoffenheim",
       "score": {
-        "home": 0,
-        "away": 1
+        "home": 1,
+        "away": 5
       },
       "forecast": {
         "home_prob": 46,
@@ -275,12 +275,12 @@
       "id": 560699,
       "competition": "Premier League",
       "utcDate": "2026-12-20T16:30:00Z",
-      "status": "IN_PLAY",
+      "status": "FINISHED",
       "homeTeam": "Arsenal",
       "awayTeam": "Man United",
       "score": {
-        "home": 1,
-        "away": 0
+        "home": 3,
+        "away": 2
       },
       "forecast": {
         "home_prob": 46,
@@ -293,12 +293,12 @@
       "id": 558485,
       "competition": "Serie A",
       "utcDate": "2026-12-20T17:00:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "homeTeam": "Genoa",
       "awayTeam": "Udinese",
       "score": {
-        "home": null,
-        "away": null
+        "home": 0,
+        "away": 2
       },
       "forecast": {
         "home_prob": 46,
@@ -311,12 +311,12 @@
       "id": 564789,
       "competition": "Primera Division",
       "utcDate": "2026-12-20T17:30:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "homeTeam": "Getafe",
       "awayTeam": "Levante",
       "score": {
-        "home": null,
-        "away": null
+        "home": 1,
+        "away": 0
       },
       "forecast": {
         "home_prob": 46,
@@ -329,12 +329,12 @@
       "id": 564790,
       "competition": "Primera Division",
       "utcDate": "2026-12-20T17:30:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "homeTeam": "Alav\u00e9s",
       "awayTeam": "Elche",
       "score": {
-        "home": null,
-        "away": null
+        "home": 2,
+        "away": 0
       },
       "forecast": {
         "home_prob": 46,
@@ -347,12 +347,12 @@
       "id": 567386,
       "competition": "Primeira Liga",
       "utcDate": "2026-12-20T18:00:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "homeTeam": "Amadora",
       "awayTeam": "Mar\u00edtimo",
       "score": {
-        "home": null,
-        "away": null
+        "home": 1,
+        "away": 1
       },
       "forecast": {
         "home_prob": 46,
@@ -365,12 +365,12 @@
       "id": 565893,
       "competition": "Bundesliga",
       "utcDate": "2026-12-20T18:30:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "homeTeam": "Schalke",
       "awayTeam": "M'gladbach",
       "score": {
-        "home": null,
-        "away": null
+        "home": 2,
+        "away": 1
       },
       "forecast": {
         "home_prob": 46,
@@ -383,12 +383,12 @@
       "id": 558795,
       "competition": "Eredivisie",
       "utcDate": "2026-12-20T19:00:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "homeTeam": "PSV",
       "awayTeam": "Zwolle",
       "score": {
-        "home": null,
-        "away": null
+        "home": 1,
+        "away": 0
       },
       "forecast": {
         "home_prob": 46,
@@ -401,12 +401,12 @@
       "id": 558483,
       "competition": "Serie A",
       "utcDate": "2026-12-20T19:45:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "homeTeam": "Atalanta",
       "awayTeam": "Napoli",
       "score": {
-        "home": null,
-        "away": null
+        "home": 2,
+        "away": 2
       },
       "forecast": {
         "home_prob": 46,
@@ -419,12 +419,12 @@
       "id": 564796,
       "competition": "Primera Division",
       "utcDate": "2026-12-20T20:00:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "homeTeam": "Deportivo",
       "awayTeam": "Real Madrid",
       "score": {
-        "home": null,
-        "away": null
+        "home": 0,
+        "away": 3
       },
       "forecast": {
         "home_prob": 46,
@@ -437,12 +437,12 @@
       "id": 567389,
       "competition": "Primeira Liga",
       "utcDate": "2026-12-20T20:30:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "homeTeam": "Santa Clara",
       "awayTeam": "Vit\u00f3ria SC",
       "score": {
-        "home": null,
-        "away": null
+        "home": 1,
+        "away": 1
       },
       "forecast": {
         "home_prob": 46,
