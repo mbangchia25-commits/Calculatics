@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T03:34:43.584854+00:00",
+  "updated_at": "2026-12-20T09:54:06.508665+00:00",
   "matches": [
     {
       "id": 558798,
@@ -56,24 +56,6 @@
       }
     },
     {
-      "id": 558797,
-      "competition": "Eredivisie",
-      "utcDate": "2026-12-20T13:30:00Z",
-      "status": "TIMED",
-      "homeTeam": "Feyenoord",
-      "awayTeam": "Twente",
-      "score": {
-        "home": null,
-        "away": null
-      },
-      "forecast": {
-        "home_prob": 46,
-        "draw_prob": 26,
-        "away_prob": 28,
-        "tip": "1"
-      }
-    },
-    {
       "id": 558792,
       "competition": "Eredivisie",
       "utcDate": "2026-12-20T13:30:00Z",
@@ -92,12 +74,12 @@
       }
     },
     {
-      "id": 558488,
-      "competition": "Serie A",
-      "utcDate": "2026-12-20T14:00:00Z",
+      "id": 558797,
+      "competition": "Eredivisie",
+      "utcDate": "2026-12-20T13:30:00Z",
       "status": "TIMED",
-      "homeTeam": "Venezia FC",
-      "awayTeam": "Monza",
+      "homeTeam": "Feyenoord",
+      "awayTeam": "Twente",
       "score": {
         "home": null,
         "away": null
@@ -110,12 +92,12 @@
       }
     },
     {
-      "id": 560694,
+      "id": 560693,
       "competition": "Premier League",
       "utcDate": "2026-12-20T14:00:00Z",
       "status": "TIMED",
-      "homeTeam": "Nottingham",
-      "awayTeam": "Everton",
+      "homeTeam": "Brighton Hove",
+      "awayTeam": "Ipswich Town",
       "score": {
         "home": null,
         "away": null
@@ -164,12 +146,30 @@
       }
     },
     {
-      "id": 560693,
+      "id": 560694,
       "competition": "Premier League",
       "utcDate": "2026-12-20T14:00:00Z",
       "status": "TIMED",
-      "homeTeam": "Brighton Hove",
-      "awayTeam": "Ipswich Town",
+      "homeTeam": "Nottingham",
+      "awayTeam": "Everton",
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "forecast": {
+        "home_prob": 46,
+        "draw_prob": 26,
+        "away_prob": 28,
+        "tip": "1"
+      }
+    },
+    {
+      "id": 558488,
+      "competition": "Serie A",
+      "utcDate": "2026-12-20T14:00:00Z",
+      "status": "TIMED",
+      "homeTeam": "Venezia FC",
+      "awayTeam": "Monza",
       "score": {
         "home": null,
         "away": null
@@ -308,12 +308,12 @@
       }
     },
     {
-      "id": 564789,
+      "id": 564790,
       "competition": "Primera Division",
       "utcDate": "2026-12-20T17:30:00Z",
       "status": "TIMED",
-      "homeTeam": "Getafe",
-      "awayTeam": "Levante",
+      "homeTeam": "Alav\u00e9s",
+      "awayTeam": "Elche",
       "score": {
         "home": null,
         "away": null
@@ -326,12 +326,12 @@
       }
     },
     {
-      "id": 564790,
+      "id": 564789,
       "competition": "Primera Division",
       "utcDate": "2026-12-20T17:30:00Z",
       "status": "TIMED",
-      "homeTeam": "Alav\u00e9s",
-      "awayTeam": "Elche",
+      "homeTeam": "Getafe",
+      "awayTeam": "Levante",
       "score": {
         "home": null,
         "away": null
