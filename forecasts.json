@@ -1,34 +1,16 @@
 {
-  "updated_at": "2026-12-21T11:29:52.766800+00:00",
+  "updated_at": "2026-12-21T20:45:41.775825+00:00",
   "matches": [
     {
       "id": 567383,
       "competition": "Primeira Liga",
       "utcDate": "2026-12-21T18:45:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "homeTeam": "Rio Ave",
       "awayTeam": "SL Benfica",
       "score": {
-        "home": null,
-        "away": null
-      },
-      "forecast": {
-        "home_prob": 46,
-        "draw_prob": 26,
-        "away_prob": 28,
-        "tip": "1"
-      }
-    },
-    {
-      "id": 560701,
-      "competition": "Premier League",
-      "utcDate": "2026-12-21T20:00:00Z",
-      "status": "TIMED",
-      "homeTeam": "Chelsea",
-      "awayTeam": "Aston Villa",
-      "score": {
-        "home": null,
-        "away": null
+        "home": 2,
+        "away": 5
       },
       "forecast": {
         "home_prob": 46,
@@ -41,12 +23,30 @@
       "id": 564788,
       "competition": "Primera Division",
       "utcDate": "2026-12-21T20:00:00Z",
-      "status": "TIMED",
+      "status": "IN_PLAY",
       "homeTeam": "Athletic",
       "awayTeam": "Real Betis",
       "score": {
-        "home": null,
-        "away": null
+        "home": 0,
+        "away": 1
+      },
+      "forecast": {
+        "home_prob": 46,
+        "draw_prob": 26,
+        "away_prob": 28,
+        "tip": "1"
+      }
+    },
+    {
+      "id": 560701,
+      "competition": "Premier League",
+      "utcDate": "2026-12-21T20:00:00Z",
+      "status": "IN_PLAY",
+      "homeTeam": "Chelsea",
+      "awayTeam": "Aston Villa",
+      "score": {
+        "home": 0,
+        "away": 2
       },
       "forecast": {
         "home_prob": 46,
