@@ -1,67 +1,31 @@
 {
-  "updated_at": "2026-12-21T20:45:41.775825+00:00",
+  "updated_at": "2026-12-22T05:28:10.508242+00:00",
   "matches": [
     {
-      "id": 567383,
+      "id": 567384,
       "competition": "Primeira Liga",
-      "utcDate": "2026-12-21T18:45:00Z",
-      "status": "FINISHED",
-      "homeTeam": "Rio Ave",
-      "awayTeam": "SL Benfica",
-      "score": {
-        "home": 2,
-        "away": 5
-      },
-      "forecast": {
-        "home_prob": 46,
-        "draw_prob": 26,
-        "away_prob": 28,
-        "tip": "1"
-      }
-    },
-    {
-      "id": 564788,
-      "competition": "Primera Division",
-      "utcDate": "2026-12-21T20:00:00Z",
-      "status": "IN_PLAY",
-      "homeTeam": "Athletic",
-      "awayTeam": "Real Betis",
-      "score": {
-        "home": 0,
-        "away": 1
-      },
-      "forecast": {
-        "home_prob": 46,
-        "draw_prob": 26,
-        "away_prob": 28,
-        "tip": "1"
-      }
-    },
-    {
-      "id": 560701,
-      "competition": "Premier League",
-      "utcDate": "2026-12-21T20:00:00Z",
-      "status": "IN_PLAY",
-      "homeTeam": "Chelsea",
-      "awayTeam": "Aston Villa",
-      "score": {
-        "home": 0,
-        "away": 2
-      },
-      "forecast": {
-        "home_prob": 46,
-        "draw_prob": 26,
-        "away_prob": 28,
-        "tip": "1"
-      }
-    },
-    {
-      "id": 567387,
-      "competition": "Primeira Liga",
-      "utcDate": "2026-12-21T20:45:00Z",
+      "utcDate": "2026-12-22T18:45:00Z",
       "status": "TIMED",
-      "homeTeam": "Famalic\u00e3o",
-      "awayTeam": "Porto",
+      "homeTeam": "Braga",
+      "awayTeam": "Acad. Viseu",
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "forecast": {
+        "home_prob": 46,
+        "draw_prob": 26,
+        "away_prob": 28,
+        "tip": "1"
+      }
+    },
+    {
+      "id": 567385,
+      "competition": "Primeira Liga",
+      "utcDate": "2026-12-22T20:45:00Z",
+      "status": "TIMED",
+      "homeTeam": "Sporting CP",
+      "awayTeam": "Estoril Praia",
       "score": {
         "home": null,
         "away": null
