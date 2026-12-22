@@ -1,16 +1,16 @@
 {
-  "updated_at": "2026-12-22T15:32:10.269293+00:00",
+  "updated_at": "2026-12-22T21:14:17.857227+00:00",
   "matches": [
     {
       "id": 567384,
       "competition": "Primeira Liga",
       "utcDate": "2026-12-22T18:45:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "homeTeam": "Braga",
       "awayTeam": "Acad. Viseu",
       "score": {
-        "home": null,
-        "away": null
+        "home": 3,
+        "away": 2
       },
       "forecast": {
         "home_prob": 46,
@@ -23,12 +23,12 @@
       "id": 567385,
       "competition": "Primeira Liga",
       "utcDate": "2026-12-22T20:45:00Z",
-      "status": "TIMED",
+      "status": "IN_PLAY",
       "homeTeam": "Sporting CP",
       "awayTeam": "Estoril Praia",
       "score": {
-        "home": null,
-        "away": null
+        "home": 1,
+        "away": 0
       },
       "forecast": {
         "home_prob": 46,
