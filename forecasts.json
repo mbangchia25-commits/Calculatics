@@ -1,15 +1,15 @@
 {
-  "updated_at": "2026-12-26T19:54:46.714853+00:00",
+  "updated_at": "2026-12-26T23:22:51.421882+00:00",
   "matches": [
     {
-      "id": 562026,
-      "competition": "Championship",
+      "id": 560702,
+      "competition": "Premier League",
       "utcDate": "2026-12-26T12:30:00Z",
       "status": "FINISHED",
-      "homeTeam": "Sheffield Utd",
-      "awayTeam": "Middlesbrough",
+      "homeTeam": "Aston Villa",
+      "awayTeam": "Leeds United",
       "score": {
-        "home": 1,
+        "home": 2,
         "away": 0
       },
       "forecast": {
@@ -38,141 +38,33 @@
       }
     },
     {
-      "id": 560702,
-      "competition": "Premier League",
+      "id": 562026,
+      "competition": "Championship",
       "utcDate": "2026-12-26T12:30:00Z",
       "status": "FINISHED",
-      "homeTeam": "Aston Villa",
-      "awayTeam": "Leeds United",
-      "score": {
-        "home": 2,
-        "away": 0
-      },
-      "forecast": {
-        "home_prob": 46,
-        "draw_prob": 26,
-        "away_prob": 28,
-        "tip": "1"
-      }
-    },
-    {
-      "id": 562028,
-      "competition": "Championship",
-      "utcDate": "2026-12-26T15:00:00Z",
-      "status": "FINISHED",
-      "homeTeam": "Blackburn",
-      "awayTeam": "Birmingham",
-      "score": {
-        "home": 0,
-        "away": 2
-      },
-      "forecast": {
-        "home_prob": 46,
-        "draw_prob": 26,
-        "away_prob": 28,
-        "tip": "1"
-      }
-    },
-    {
-      "id": 560705,
-      "competition": "Premier League",
-      "utcDate": "2026-12-26T15:00:00Z",
-      "status": "FINISHED",
-      "homeTeam": "Everton",
-      "awayTeam": "Sunderland",
-      "score": {
-        "home": 0,
-        "away": 2
-      },
-      "forecast": {
-        "home_prob": 46,
-        "draw_prob": 26,
-        "away_prob": 28,
-        "tip": "1"
-      }
-    },
-    {
-      "id": 562034,
-      "competition": "Championship",
-      "utcDate": "2026-12-26T15:00:00Z",
-      "status": "FINISHED",
-      "homeTeam": "Lincoln City",
-      "awayTeam": "West Brom",
-      "score": {
-        "home": 0,
-        "away": 0
-      },
-      "forecast": {
-        "home_prob": 46,
-        "draw_prob": 26,
-        "away_prob": 28,
-        "tip": "1"
-      }
-    },
-    {
-      "id": 562030,
-      "competition": "Championship",
-      "utcDate": "2026-12-26T15:00:00Z",
-      "status": "FINISHED",
-      "homeTeam": "Wolverhampton",
-      "awayTeam": "Swansea",
-      "score": {
-        "home": 2,
-        "away": 2
-      },
-      "forecast": {
-        "home_prob": 46,
-        "draw_prob": 26,
-        "away_prob": 28,
-        "tip": "1"
-      }
-    },
-    {
-      "id": 560708,
-      "competition": "Premier League",
-      "utcDate": "2026-12-26T15:00:00Z",
-      "status": "FINISHED",
-      "homeTeam": "Fulham",
-      "awayTeam": "Brighton Hove",
-      "score": {
-        "home": 0,
-        "away": 4
-      },
-      "forecast": {
-        "home_prob": 46,
-        "draw_prob": 26,
-        "away_prob": 28,
-        "tip": "1"
-      }
-    },
-    {
-      "id": 562036,
-      "competition": "Championship",
-      "utcDate": "2026-12-26T15:00:00Z",
-      "status": "FINISHED",
-      "homeTeam": "Charlton",
-      "awayTeam": "Southampton",
-      "score": {
-        "home": 2,
-        "away": 1
-      },
-      "forecast": {
-        "home_prob": 46,
-        "draw_prob": 26,
-        "away_prob": 28,
-        "tip": "1"
-      }
-    },
-    {
-      "id": 562032,
-      "competition": "Championship",
-      "utcDate": "2026-12-26T15:00:00Z",
-      "status": "FINISHED",
-      "homeTeam": "Stoke",
-      "awayTeam": "Wrexham",
+      "homeTeam": "Sheffield Utd",
+      "awayTeam": "Middlesbrough",
       "score": {
         "home": 1,
-        "away": 2
+        "away": 0
+      },
+      "forecast": {
+        "home_prob": 46,
+        "draw_prob": 26,
+        "away_prob": 28,
+        "tip": "1"
+      }
+    },
+    {
+      "id": 562027,
+      "competition": "Championship",
+      "utcDate": "2026-12-26T15:00:00Z",
+      "status": "FINISHED",
+      "homeTeam": "Portsmouth",
+      "awayTeam": "Watford",
+      "score": {
+        "home": 4,
+        "away": 4
       },
       "forecast": {
         "home_prob": 46,
@@ -290,15 +182,123 @@
       }
     },
     {
-      "id": 562027,
+      "id": 562032,
       "competition": "Championship",
       "utcDate": "2026-12-26T15:00:00Z",
       "status": "FINISHED",
-      "homeTeam": "Portsmouth",
-      "awayTeam": "Watford",
+      "homeTeam": "Stoke",
+      "awayTeam": "Wrexham",
       "score": {
-        "home": 4,
+        "home": 1,
+        "away": 2
+      },
+      "forecast": {
+        "home_prob": 46,
+        "draw_prob": 26,
+        "away_prob": 28,
+        "tip": "1"
+      }
+    },
+    {
+      "id": 562028,
+      "competition": "Championship",
+      "utcDate": "2026-12-26T15:00:00Z",
+      "status": "FINISHED",
+      "homeTeam": "Blackburn",
+      "awayTeam": "Birmingham",
+      "score": {
+        "home": 0,
+        "away": 2
+      },
+      "forecast": {
+        "home_prob": 46,
+        "draw_prob": 26,
+        "away_prob": 28,
+        "tip": "1"
+      }
+    },
+    {
+      "id": 560705,
+      "competition": "Premier League",
+      "utcDate": "2026-12-26T15:00:00Z",
+      "status": "FINISHED",
+      "homeTeam": "Everton",
+      "awayTeam": "Sunderland",
+      "score": {
+        "home": 0,
+        "away": 2
+      },
+      "forecast": {
+        "home_prob": 46,
+        "draw_prob": 26,
+        "away_prob": 28,
+        "tip": "1"
+      }
+    },
+    {
+      "id": 562034,
+      "competition": "Championship",
+      "utcDate": "2026-12-26T15:00:00Z",
+      "status": "FINISHED",
+      "homeTeam": "Lincoln City",
+      "awayTeam": "West Brom",
+      "score": {
+        "home": 0,
+        "away": 0
+      },
+      "forecast": {
+        "home_prob": 46,
+        "draw_prob": 26,
+        "away_prob": 28,
+        "tip": "1"
+      }
+    },
+    {
+      "id": 562030,
+      "competition": "Championship",
+      "utcDate": "2026-12-26T15:00:00Z",
+      "status": "FINISHED",
+      "homeTeam": "Wolverhampton",
+      "awayTeam": "Swansea",
+      "score": {
+        "home": 2,
+        "away": 2
+      },
+      "forecast": {
+        "home_prob": 46,
+        "draw_prob": 26,
+        "away_prob": 28,
+        "tip": "1"
+      }
+    },
+    {
+      "id": 560708,
+      "competition": "Premier League",
+      "utcDate": "2026-12-26T15:00:00Z",
+      "status": "FINISHED",
+      "homeTeam": "Fulham",
+      "awayTeam": "Brighton Hove",
+      "score": {
+        "home": 0,
         "away": 4
+      },
+      "forecast": {
+        "home_prob": 46,
+        "draw_prob": 26,
+        "away_prob": 28,
+        "tip": "1"
+      }
+    },
+    {
+      "id": 562036,
+      "competition": "Championship",
+      "utcDate": "2026-12-26T15:00:00Z",
+      "status": "FINISHED",
+      "homeTeam": "Charlton",
+      "awayTeam": "Southampton",
+      "score": {
+        "home": 2,
+        "away": 1
       },
       "forecast": {
         "home_prob": 46,
@@ -329,12 +329,12 @@
       "id": 560707,
       "competition": "Premier League",
       "utcDate": "2026-12-26T20:00:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "homeTeam": "Newcastle",
       "awayTeam": "Man City",
       "score": {
-        "home": null,
-        "away": null
+        "home": 1,
+        "away": 2
       },
       "forecast": {
         "home_prob": 46,
