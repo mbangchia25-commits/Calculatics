@@ -1,16 +1,16 @@
 {
-  "updated_at": "2026-12-27T15:01:51.782316+00:00",
+  "updated_at": "2026-12-27T20:20:07.217803+00:00",
   "matches": [
     {
       "id": 560706,
       "competition": "Premier League",
       "utcDate": "2026-12-27T14:00:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "homeTeam": "Coventry City",
       "awayTeam": "Chelsea",
       "score": {
-        "home": null,
-        "away": null
+        "home": 1,
+        "away": 3
       },
       "forecast": {
         "home_prob": 46,
@@ -23,12 +23,12 @@
       "id": 567395,
       "competition": "Primeira Liga",
       "utcDate": "2026-12-27T15:30:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "homeTeam": "Santa Clara",
       "awayTeam": "Amadora",
       "score": {
-        "home": null,
-        "away": null
+        "home": 4,
+        "away": 0
       },
       "forecast": {
         "home_prob": 46,
@@ -41,12 +41,12 @@
       "id": 560703,
       "competition": "Premier League",
       "utcDate": "2026-12-27T16:30:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "homeTeam": "Man United",
       "awayTeam": "Nottingham",
       "score": {
-        "home": null,
-        "away": null
+        "home": 2,
+        "away": 0
       },
       "forecast": {
         "home_prob": 46,
@@ -59,12 +59,12 @@
       "id": 560704,
       "competition": "Premier League",
       "utcDate": "2026-12-27T19:00:00Z",
-      "status": "TIMED",
+      "status": "IN_PLAY",
       "homeTeam": "Crystal Palace",
       "awayTeam": "Arsenal",
       "score": {
-        "home": null,
-        "away": null
+        "home": 0,
+        "away": 0
       },
       "forecast": {
         "home_prob": 46,
