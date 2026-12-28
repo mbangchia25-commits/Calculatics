@@ -1,34 +1,16 @@
 {
-  "updated_at": "2026-12-27T20:20:07.217803+00:00",
+  "updated_at": "2026-12-28T04:41:11.938113+00:00",
   "matches": [
     {
-      "id": 560706,
-      "competition": "Premier League",
-      "utcDate": "2026-12-27T14:00:00Z",
-      "status": "FINISHED",
-      "homeTeam": "Coventry City",
-      "awayTeam": "Chelsea",
-      "score": {
-        "home": 1,
-        "away": 3
-      },
-      "forecast": {
-        "home_prob": 46,
-        "draw_prob": 26,
-        "away_prob": 28,
-        "tip": "1"
-      }
-    },
-    {
-      "id": 567395,
+      "id": 567399,
       "competition": "Primeira Liga",
-      "utcDate": "2026-12-27T15:30:00Z",
-      "status": "FINISHED",
-      "homeTeam": "Santa Clara",
-      "awayTeam": "Amadora",
+      "utcDate": "2026-12-28T18:00:00Z",
+      "status": "TIMED",
+      "homeTeam": "Mar\u00edtimo",
+      "awayTeam": "Braga",
       "score": {
-        "home": 4,
-        "away": 0
+        "home": null,
+        "away": null
       },
       "forecast": {
         "home_prob": 46,
@@ -38,15 +20,15 @@
       }
     },
     {
-      "id": 560703,
-      "competition": "Premier League",
-      "utcDate": "2026-12-27T16:30:00Z",
-      "status": "FINISHED",
-      "homeTeam": "Man United",
-      "awayTeam": "Nottingham",
+      "id": 567398,
+      "competition": "Primeira Liga",
+      "utcDate": "2026-12-28T18:45:00Z",
+      "status": "TIMED",
+      "homeTeam": "Gil Vicente",
+      "awayTeam": "Arouca",
       "score": {
-        "home": 2,
-        "away": 0
+        "home": null,
+        "away": null
       },
       "forecast": {
         "home_prob": 46,
@@ -56,15 +38,15 @@
       }
     },
     {
-      "id": 560704,
-      "competition": "Premier League",
-      "utcDate": "2026-12-27T19:00:00Z",
-      "status": "IN_PLAY",
-      "homeTeam": "Crystal Palace",
-      "awayTeam": "Arsenal",
+      "id": 567394,
+      "competition": "Primeira Liga",
+      "utcDate": "2026-12-28T20:45:00Z",
+      "status": "TIMED",
+      "homeTeam": "Porto",
+      "awayTeam": "CD Nacional",
       "score": {
-        "home": 0,
-        "away": 0
+        "home": null,
+        "away": null
       },
       "forecast": {
         "home_prob": 46,
