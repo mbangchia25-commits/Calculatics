@@ -1,42 +1,6 @@
 {
-  "updated_at": "2026-12-30T01:10:44.034304+00:00",
+  "updated_at": "2026-12-30T11:31:41.176477+00:00",
   "matches": [
-    {
-      "id": 560713,
-      "competition": "Premier League",
-      "utcDate": "2026-12-30T19:30:00Z",
-      "status": "TIMED",
-      "homeTeam": "Coventry City",
-      "awayTeam": "Brentford",
-      "score": {
-        "home": null,
-        "away": null
-      },
-      "forecast": {
-        "home_prob": 46,
-        "draw_prob": 26,
-        "away_prob": 28,
-        "tip": "1"
-      }
-    },
-    {
-      "id": 560715,
-      "competition": "Premier League",
-      "utcDate": "2026-12-30T19:30:00Z",
-      "status": "TIMED",
-      "homeTeam": "Newcastle",
-      "awayTeam": "Nottingham",
-      "score": {
-        "home": null,
-        "away": null
-      },
-      "forecast": {
-        "home_prob": 46,
-        "draw_prob": 26,
-        "away_prob": 28,
-        "tip": "1"
-      }
-    },
     {
       "id": 560721,
       "competition": "Premier League",
@@ -92,6 +56,60 @@
       }
     },
     {
+      "id": 560713,
+      "competition": "Premier League",
+      "utcDate": "2026-12-30T19:30:00Z",
+      "status": "TIMED",
+      "homeTeam": "Coventry City",
+      "awayTeam": "Brentford",
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "forecast": {
+        "home_prob": 46,
+        "draw_prob": 26,
+        "away_prob": 28,
+        "tip": "1"
+      }
+    },
+    {
+      "id": 560715,
+      "competition": "Premier League",
+      "utcDate": "2026-12-30T19:30:00Z",
+      "status": "TIMED",
+      "homeTeam": "Newcastle",
+      "awayTeam": "Nottingham",
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "forecast": {
+        "home_prob": 46,
+        "draw_prob": 26,
+        "away_prob": 28,
+        "tip": "1"
+      }
+    },
+    {
+      "id": 560714,
+      "competition": "Premier League",
+      "utcDate": "2026-12-30T20:15:00Z",
+      "status": "TIMED",
+      "homeTeam": "Aston Villa",
+      "awayTeam": "Liverpool",
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "forecast": {
+        "home_prob": 46,
+        "draw_prob": 26,
+        "away_prob": 28,
+        "tip": "1"
+      }
+    },
+    {
       "id": 567400,
       "competition": "Primeira Liga",
       "utcDate": "2026-12-30T20:15:00Z",
@@ -116,24 +134,6 @@
       "status": "TIMED",
       "homeTeam": "Ipswich Town",
       "awayTeam": "Chelsea",
-      "score": {
-        "home": null,
-        "away": null
-      },
-      "forecast": {
-        "home_prob": 46,
-        "draw_prob": 26,
-        "away_prob": 28,
-        "tip": "1"
-      }
-    },
-    {
-      "id": 560714,
-      "competition": "Premier League",
-      "utcDate": "2026-12-30T20:15:00Z",
-      "status": "TIMED",
-      "homeTeam": "Aston Villa",
-      "awayTeam": "Liverpool",
       "score": {
         "home": null,
         "away": null
