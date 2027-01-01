@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T12:08:50.358438+00:00",
+  "updated_at": "2027-01-01T21:56:39.034300+00:00",
   "matches": [
     {
       "id": 562059,
@@ -8,24 +8,6 @@
       "status": "SCHEDULED",
       "homeTeam": "Millwall",
       "awayTeam": "Wolverhampton",
-      "score": {
-        "home": null,
-        "away": null
-      },
-      "forecast": {
-        "home_prob": 46,
-        "draw_prob": 26,
-        "away_prob": 28,
-        "tip": "1"
-      }
-    },
-    {
-      "id": 562056,
-      "competition": "Championship",
-      "utcDate": "2027-01-01T15:00:00Z",
-      "status": "SCHEDULED",
-      "homeTeam": "Norwich",
-      "awayTeam": "Lincoln City",
       "score": {
         "home": null,
         "away": null
@@ -110,30 +92,12 @@
       }
     },
     {
-      "id": 562051,
+      "id": 562056,
       "competition": "Championship",
       "utcDate": "2027-01-01T15:00:00Z",
       "status": "SCHEDULED",
-      "homeTeam": "Watford",
-      "awayTeam": "QPR",
-      "score": {
-        "home": null,
-        "away": null
-      },
-      "forecast": {
-        "home_prob": 46,
-        "draw_prob": 26,
-        "away_prob": 28,
-        "tip": "1"
-      }
-    },
-    {
-      "id": 562057,
-      "competition": "Championship",
-      "utcDate": "2027-01-01T15:00:00Z",
-      "status": "SCHEDULED",
-      "homeTeam": "Swansea",
-      "awayTeam": "Charlton",
+      "homeTeam": "Norwich",
+      "awayTeam": "Lincoln City",
       "score": {
         "home": null,
         "away": null
@@ -188,6 +152,42 @@
       "status": "SCHEDULED",
       "homeTeam": "West Brom",
       "awayTeam": "Stoke",
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "forecast": {
+        "home_prob": 46,
+        "draw_prob": 26,
+        "away_prob": 28,
+        "tip": "1"
+      }
+    },
+    {
+      "id": 562051,
+      "competition": "Championship",
+      "utcDate": "2027-01-01T15:00:00Z",
+      "status": "SCHEDULED",
+      "homeTeam": "Watford",
+      "awayTeam": "QPR",
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "forecast": {
+        "home_prob": 46,
+        "draw_prob": 26,
+        "away_prob": 28,
+        "tip": "1"
+      }
+    },
+    {
+      "id": 562057,
+      "competition": "Championship",
+      "utcDate": "2027-01-01T15:00:00Z",
+      "status": "SCHEDULED",
+      "homeTeam": "Swansea",
+      "awayTeam": "Charlton",
       "score": {
         "home": null,
         "away": null
