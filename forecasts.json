@@ -1,229 +1,391 @@
 {
-  "updated_at": "2027-01-01T21:56:39.034300+00:00",
+  "updated_at": "2027-01-02T04:46:23.102971+00:00",
   "matches": [
     {
-      "id": 562059,
-      "competition": "Championship",
-      "utcDate": "2027-01-01T12:30:00Z",
-      "status": "SCHEDULED",
-      "homeTeam": "Millwall",
-      "awayTeam": "Wolverhampton",
-      "score": {
-        "home": null,
-        "away": null
-      },
-      "forecast": {
-        "home_prob": 46,
-        "draw_prob": 26,
-        "away_prob": 28,
-        "tip": "1"
-      }
-    },
-    {
-      "id": 562058,
-      "competition": "Championship",
-      "utcDate": "2027-01-01T15:00:00Z",
-      "status": "SCHEDULED",
-      "homeTeam": "Wrexham",
-      "awayTeam": "Bolton",
-      "score": {
-        "home": null,
-        "away": null
-      },
-      "forecast": {
-        "home_prob": 46,
-        "draw_prob": 26,
-        "away_prob": 28,
-        "tip": "1"
-      }
-    },
-    {
-      "id": 562054,
-      "competition": "Championship",
-      "utcDate": "2027-01-01T15:00:00Z",
-      "status": "SCHEDULED",
-      "homeTeam": "Birmingham",
-      "awayTeam": "Portsmouth",
-      "score": {
-        "home": null,
-        "away": null
-      },
-      "forecast": {
-        "home_prob": 46,
-        "draw_prob": 26,
-        "away_prob": 28,
-        "tip": "1"
-      }
-    },
-    {
-      "id": 562050,
-      "competition": "Championship",
-      "utcDate": "2027-01-01T15:00:00Z",
-      "status": "SCHEDULED",
-      "homeTeam": "Southampton",
-      "awayTeam": "Cardiff",
-      "score": {
-        "home": null,
-        "away": null
-      },
-      "forecast": {
-        "home_prob": 46,
-        "draw_prob": 26,
-        "away_prob": 28,
-        "tip": "1"
-      }
-    },
-    {
-      "id": 562060,
-      "competition": "Championship",
-      "utcDate": "2027-01-01T15:00:00Z",
-      "status": "SCHEDULED",
-      "homeTeam": "Bristol City",
-      "awayTeam": "West Ham",
-      "score": {
-        "home": null,
-        "away": null
-      },
-      "forecast": {
-        "home_prob": 46,
-        "draw_prob": 26,
-        "away_prob": 28,
-        "tip": "1"
-      }
-    },
-    {
-      "id": 562056,
-      "competition": "Championship",
-      "utcDate": "2027-01-01T15:00:00Z",
-      "status": "SCHEDULED",
-      "homeTeam": "Norwich",
-      "awayTeam": "Lincoln City",
-      "score": {
-        "home": null,
-        "away": null
-      },
-      "forecast": {
-        "home_prob": 46,
-        "draw_prob": 26,
-        "away_prob": 28,
-        "tip": "1"
-      }
-    },
-    {
-      "id": 562053,
-      "competition": "Championship",
-      "utcDate": "2027-01-01T15:00:00Z",
-      "status": "SCHEDULED",
-      "homeTeam": "Derby County",
-      "awayTeam": "Blackburn",
-      "score": {
-        "home": null,
-        "away": null
-      },
-      "forecast": {
-        "home_prob": 46,
-        "draw_prob": 26,
-        "away_prob": 28,
-        "tip": "1"
-      }
-    },
-    {
-      "id": 562049,
-      "competition": "Championship",
-      "utcDate": "2027-01-01T15:00:00Z",
-      "status": "SCHEDULED",
-      "homeTeam": "Middlesbrough",
-      "awayTeam": "Preston NE",
-      "score": {
-        "home": null,
-        "away": null
-      },
-      "forecast": {
-        "home_prob": 46,
-        "draw_prob": 26,
-        "away_prob": 28,
-        "tip": "1"
-      }
-    },
-    {
-      "id": 562055,
-      "competition": "Championship",
-      "utcDate": "2027-01-01T15:00:00Z",
-      "status": "SCHEDULED",
-      "homeTeam": "West Brom",
-      "awayTeam": "Stoke",
-      "score": {
-        "home": null,
-        "away": null
-      },
-      "forecast": {
-        "home_prob": 46,
-        "draw_prob": 26,
-        "away_prob": 28,
-        "tip": "1"
-      }
-    },
-    {
-      "id": 562051,
-      "competition": "Championship",
-      "utcDate": "2027-01-01T15:00:00Z",
-      "status": "SCHEDULED",
-      "homeTeam": "Watford",
-      "awayTeam": "QPR",
-      "score": {
-        "home": null,
-        "away": null
-      },
-      "forecast": {
-        "home_prob": 46,
-        "draw_prob": 26,
-        "away_prob": 28,
-        "tip": "1"
-      }
-    },
-    {
-      "id": 562057,
-      "competition": "Championship",
-      "utcDate": "2027-01-01T15:00:00Z",
-      "status": "SCHEDULED",
-      "homeTeam": "Swansea",
-      "awayTeam": "Charlton",
-      "score": {
-        "home": null,
-        "away": null
-      },
-      "forecast": {
-        "home_prob": 46,
-        "draw_prob": 26,
-        "away_prob": 28,
-        "tip": "1"
-      }
-    },
-    {
-      "id": 562052,
-      "competition": "Championship",
-      "utcDate": "2027-01-01T17:30:00Z",
-      "status": "SCHEDULED",
-      "homeTeam": "Burnley",
-      "awayTeam": "Sheffield Utd",
-      "score": {
-        "home": null,
-        "away": null
-      },
-      "forecast": {
-        "home_prob": 46,
-        "draw_prob": 26,
-        "away_prob": 28,
-        "tip": "1"
-      }
-    },
-    {
-      "id": 560724,
-      "competition": "Premier League",
-      "utcDate": "2027-01-01T20:00:00Z",
+      "id": 558473,
+      "competition": "Serie A",
+      "utcDate": "2027-01-02T11:30:00Z",
       "status": "TIMED",
-      "homeTeam": "Leeds United",
-      "awayTeam": "Everton",
+      "homeTeam": "Cagliari",
+      "awayTeam": "Genoa",
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "forecast": {
+        "home_prob": 46,
+        "draw_prob": 26,
+        "away_prob": 28,
+        "tip": "1"
+      }
+    },
+    {
+      "id": 560730,
+      "competition": "Premier League",
+      "utcDate": "2027-01-02T12:30:00Z",
+      "status": "TIMED",
+      "homeTeam": "Brighton Hove",
+      "awayTeam": "Man United",
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "forecast": {
+        "home_prob": 46,
+        "draw_prob": 26,
+        "away_prob": 28,
+        "tip": "1"
+      }
+    },
+    {
+      "id": 564807,
+      "competition": "Primera Division",
+      "utcDate": "2027-01-02T13:00:00Z",
+      "status": "TIMED",
+      "homeTeam": "Rayo Vallecano",
+      "awayTeam": "Atleti",
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "forecast": {
+        "home_prob": 46,
+        "draw_prob": 26,
+        "away_prob": 28,
+        "tip": "1"
+      }
+    },
+    {
+      "id": 558474,
+      "competition": "Serie A",
+      "utcDate": "2027-01-02T14:00:00Z",
+      "status": "TIMED",
+      "homeTeam": "Torino",
+      "awayTeam": "Venezia FC",
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "forecast": {
+        "home_prob": 46,
+        "draw_prob": 26,
+        "away_prob": 28,
+        "tip": "1"
+      }
+    },
+    {
+      "id": 558478,
+      "competition": "Serie A",
+      "utcDate": "2027-01-02T14:00:00Z",
+      "status": "TIMED",
+      "homeTeam": "Fiorentina",
+      "awayTeam": "Lazio",
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "forecast": {
+        "home_prob": 46,
+        "draw_prob": 26,
+        "away_prob": 28,
+        "tip": "1"
+      }
+    },
+    {
+      "id": 560723,
+      "competition": "Premier League",
+      "utcDate": "2027-01-02T15:00:00Z",
+      "status": "TIMED",
+      "homeTeam": "Brentford",
+      "awayTeam": "Crystal Palace",
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "forecast": {
+        "home_prob": 46,
+        "draw_prob": 26,
+        "away_prob": 28,
+        "tip": "1"
+      }
+    },
+    {
+      "id": 560726,
+      "competition": "Premier League",
+      "utcDate": "2027-01-02T15:00:00Z",
+      "status": "TIMED",
+      "homeTeam": "Sunderland",
+      "awayTeam": "Hull City",
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "forecast": {
+        "home_prob": 46,
+        "draw_prob": 26,
+        "away_prob": 28,
+        "tip": "1"
+      }
+    },
+    {
+      "id": 560729,
+      "competition": "Premier League",
+      "utcDate": "2027-01-02T15:00:00Z",
+      "status": "TIMED",
+      "homeTeam": "Nottingham",
+      "awayTeam": "Fulham",
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "forecast": {
+        "home_prob": 46,
+        "draw_prob": 26,
+        "away_prob": 28,
+        "tip": "1"
+      }
+    },
+    {
+      "id": 560725,
+      "competition": "Premier League",
+      "utcDate": "2027-01-02T15:00:00Z",
+      "status": "TIMED",
+      "homeTeam": "Arsenal",
+      "awayTeam": "Ipswich Town",
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "forecast": {
+        "home_prob": 46,
+        "draw_prob": 26,
+        "away_prob": 28,
+        "tip": "1"
+      }
+    },
+    {
+      "id": 560727,
+      "competition": "Premier League",
+      "utcDate": "2027-01-02T15:00:00Z",
+      "status": "TIMED",
+      "homeTeam": "Liverpool",
+      "awayTeam": "Coventry City",
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "forecast": {
+        "home_prob": 46,
+        "draw_prob": 26,
+        "away_prob": 28,
+        "tip": "1"
+      }
+    },
+    {
+      "id": 564800,
+      "competition": "Primera Division",
+      "utcDate": "2027-01-02T15:15:00Z",
+      "status": "TIMED",
+      "homeTeam": "Levante",
+      "awayTeam": "Valencia",
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "forecast": {
+        "home_prob": 46,
+        "draw_prob": 26,
+        "away_prob": 28,
+        "tip": "1"
+      }
+    },
+    {
+      "id": 559587,
+      "competition": "Ligue 1",
+      "utcDate": "2027-01-02T16:00:00Z",
+      "status": "TIMED",
+      "homeTeam": "Brest",
+      "awayTeam": "Marseille",
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "forecast": {
+        "home_prob": 46,
+        "draw_prob": 26,
+        "away_prob": 28,
+        "tip": "1"
+      }
+    },
+    {
+      "id": 558471,
+      "competition": "Serie A",
+      "utcDate": "2027-01-02T17:00:00Z",
+      "status": "TIMED",
+      "homeTeam": "Roma",
+      "awayTeam": "Frosinone",
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "forecast": {
+        "home_prob": 46,
+        "draw_prob": 26,
+        "away_prob": 28,
+        "tip": "1"
+      }
+    },
+    {
+      "id": 564799,
+      "competition": "Primera Division",
+      "utcDate": "2027-01-02T17:30:00Z",
+      "status": "TIMED",
+      "homeTeam": "Real Sociedad",
+      "awayTeam": "Osasuna",
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "forecast": {
+        "home_prob": 46,
+        "draw_prob": 26,
+        "away_prob": 28,
+        "tip": "1"
+      }
+    },
+    {
+      "id": 560722,
+      "competition": "Premier League",
+      "utcDate": "2027-01-02T17:30:00Z",
+      "status": "TIMED",
+      "homeTeam": "Bournemouth",
+      "awayTeam": "Aston Villa",
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "forecast": {
+        "home_prob": 46,
+        "draw_prob": 26,
+        "away_prob": 28,
+        "tip": "1"
+      }
+    },
+    {
+      "id": 558475,
+      "competition": "Serie A",
+      "utcDate": "2027-01-02T19:45:00Z",
+      "status": "TIMED",
+      "homeTeam": "Monza",
+      "awayTeam": "Milan",
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "forecast": {
+        "home_prob": 46,
+        "draw_prob": 26,
+        "away_prob": 28,
+        "tip": "1"
+      }
+    },
+    {
+      "id": 559589,
+      "competition": "Ligue 1",
+      "utcDate": "2027-01-02T20:00:00Z",
+      "status": "TIMED",
+      "homeTeam": "Toulouse",
+      "awayTeam": "Angers SCO",
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "forecast": {
+        "home_prob": 46,
+        "draw_prob": 26,
+        "away_prob": 28,
+        "tip": "1"
+      }
+    },
+    {
+      "id": 564805,
+      "competition": "Primera Division",
+      "utcDate": "2027-01-02T20:00:00Z",
+      "status": "TIMED",
+      "homeTeam": "Espanyol",
+      "awayTeam": "Bar\u00e7a",
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "forecast": {
+        "home_prob": 46,
+        "draw_prob": 26,
+        "away_prob": 28,
+        "tip": "1"
+      }
+    },
+    {
+      "id": 559592,
+      "competition": "Ligue 1",
+      "utcDate": "2027-01-02T20:00:00Z",
+      "status": "TIMED",
+      "homeTeam": "Lorient",
+      "awayTeam": "Auxerre",
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "forecast": {
+        "home_prob": 46,
+        "draw_prob": 26,
+        "away_prob": 28,
+        "tip": "1"
+      }
+    },
+    {
+      "id": 559590,
+      "competition": "Ligue 1",
+      "utcDate": "2027-01-02T20:00:00Z",
+      "status": "TIMED",
+      "homeTeam": "Monaco",
+      "awayTeam": "Nice",
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "forecast": {
+        "home_prob": 46,
+        "draw_prob": 26,
+        "away_prob": 28,
+        "tip": "1"
+      }
+    },
+    {
+      "id": 559588,
+      "competition": "Ligue 1",
+      "utcDate": "2027-01-02T20:00:00Z",
+      "status": "TIMED",
+      "homeTeam": "Troyes",
+      "awayTeam": "Stade Rennais",
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "forecast": {
+        "home_prob": 46,
+        "draw_prob": 26,
+        "away_prob": 28,
+        "tip": "1"
+      }
+    },
+    {
+      "id": 567409,
+      "competition": "Primeira Liga",
+      "utcDate": "2027-01-02T20:30:00Z",
+      "status": "TIMED",
+      "homeTeam": "Sporting CP",
+      "awayTeam": "Santa Clara",
       "score": {
         "home": null,
         "away": null
